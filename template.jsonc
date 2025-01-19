@@ -1,17 +1,5 @@
 {
-  // You are required to perform the following tasks:
-  // 1. analyze the provided latex documents (question paper + marking guide)
-  // 2. map questions in question paper to solutions in marking guide
-  // 3. create a json object representing each question that matches this exact object and properties
-  // 4. for each question, if the answer to that question in the memo is a simple and single numeric value such as 20.22, 4, 78.394, 1, 100 etc then just make it numeric and leave as is
-  // -- but if the answer to that question is not a simple or single numeric value e.g x = 3 or y = 2, x + 3, x^2 - 4x + 2, then turn this question into a multiple choice question, generate 3 options and get the fourth option from the marking guide answer, layout options in a randomized fashion.
-  // 5. for each question, refer to the marking guide explanation and produce a slighly enhanced explanation (keep it short and understandable)
-  // 6. the final output should be json with a list of all formatted and revised questions e.g [{id...}, {id...}, {id..}]
-  // 7. ensure each question model is exactly like this model without any added or subtracted properties.
-  // The model below is not mathematically consistent, questions, explanations, options and answers here are just examples of formatting.
-  // Please ensure the models you produce are mathematically consistent.
-  // Only reply with the final model, no extra words or anything else please, limit response to just json.
-  "id": "unique identifier", // for the id use the name of the attached latex file (excluding the extension)
+  "id": "generate random guid",
   "schemaVersion": 1.0, // keep this as is
   "questionData": {
     "type": "multiple-choice", // [multiple-choice, numeric] should just be one or the other, i.e. a question can either be multiple-choice or numeric
@@ -35,6 +23,6 @@
     "topic": "Algebra", // choose topic from [1. Functions; 2. Number Patterns, Sequences & Series; 3. Finance, Growth & Decay; 4. Algebra; 5. Differential Calculus; 6. Probability; 7. Euclidean Geometry and Measurement; 8. Analytical Geometry; 9. Trigonometry; 10. Statistics ]
     "marks": 2, // get marks from the marking guide
     "points": 20, // points are just marks multiplied by 10, if a question is 5 marks points = 50
-    "image": "image if any" // infer whether the question has an image from latex and use the image name is the identifier here otherwise leave it blank
+    "image": "image if any" // leave blank
   }
 }

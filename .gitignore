@@ -12,6 +12,7 @@ venv/
 
 papers/
 output/
+latex/
 
 # Distribution / packaging
 *.egg-info/
