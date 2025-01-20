@@ -1,0 +1,44 @@
+2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:189 - Starting conversion workflow for: papers/2020_grade12_maths_p1.pdf
+2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:190 - Conversion parameters: polling_interval=5s, timeout=600s
+2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:63 - Attempting to upload PDF: papers/2020_grade12_maths_p1.pdf
+2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:92 - Sending PDF to Mathpix API using chunked upload
+2025-01-19 18:49:13,435 - INFO - mathpix_processor.py:105 - Upload successful. PDF ID: unknown
+2025-01-19 18:49:13,436 - ERROR - mathpix_processor.py:224 - Conversion workflow failed: 'pdf_id'
+2025-01-19 18:49:13,436 - ERROR - mathpix_processor.py:248 - Main workflow failed: 'pdf_id'
+2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:189 - Starting conversion workflow for: papers/2020_grade12_maths_p1_mg.pdf
+2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:190 - Conversion parameters: polling_interval=5s, timeout=600s
+2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:63 - Attempting to upload PDF: papers/2020_grade12_maths_p1_mg.pdf
+2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:92 - Sending PDF to Mathpix API using chunked upload
+2025-01-19 18:51:59,841 - INFO - mathpix_processor.py:105 - Upload successful. PDF ID: 2025_01_19_838e15385e5a79a51d16g
+2025-01-19 18:52:00,232 - INFO - mathpix_processor.py:215 - Conversion in progress... Status: loaded
+2025-01-19 18:52:06,018 - INFO - mathpix_processor.py:208 - Conversion completed successfully
+2025-01-19 18:52:06,019 - INFO - mathpix_processor.py:151 - Downloading result for PDF ID: 2025_01_19_838e15385e5a79a51d16g
+2025-01-19 18:52:08,326 - INFO - mathpix_processor.py:165 - Result downloaded successfully to: output/2025_01_19_838e15385e5a79a51d16g_latex.zip
+2025-01-19 18:52:08,326 - INFO - mathpix_processor.py:220 - Conversion workflow completed successfully
+2025-01-19 18:52:08,327 - INFO - mathpix_processor.py:245 - Main workflow completed. Result saved to: output/2025_01_19_838e15385e5a79a51d16g_latex.zip
+2025-01-19 18:56:56,394 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-19 18:56:56,395 - INFO - mathpix_processor.py:189 - Starting conversion workflow for: papers/2020_grade12_maths_p1.pdf
+2025-01-19 18:56:56,395 - INFO - mathpix_processor.py:190 - Conversion parameters: polling_interval=5s, timeout=600s
+2025-01-19 18:56:56,395 - INFO - mathpix_processor.py:63 - Attempting to upload PDF: papers/2020_grade12_maths_p1.pdf
+2025-01-19 18:56:56,395 - INFO - mathpix_processor.py:92 - Sending PDF to Mathpix API using chunked upload
+2025-01-19 18:56:58,420 - INFO - mathpix_processor.py:105 - Upload successful. PDF ID: 2025_01_19_20d0a59aafce4ed474eag
+2025-01-19 18:56:59,039 - INFO - mathpix_processor.py:215 - Conversion in progress... Status: loaded
+2025-01-19 18:57:04,673 - INFO - mathpix_processor.py:208 - Conversion completed successfully
+2025-01-19 18:57:04,674 - INFO - mathpix_processor.py:151 - Downloading result for PDF ID: 2025_01_19_20d0a59aafce4ed474eag
+2025-01-19 18:57:05,335 - INFO - mathpix_processor.py:165 - Result downloaded successfully to: output/2025_01_19_20d0a59aafce4ed474eag.mmd
+2025-01-19 18:57:05,335 - INFO - mathpix_processor.py:220 - Conversion workflow completed successfully
+2025-01-19 18:57:05,335 - INFO - mathpix_processor.py:245 - Main workflow completed. Result saved to: output/2025_01_19_20d0a59aafce4ed474eag.mmd
+2025-01-19 18:58:59,820 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-19 18:58:59,820 - INFO - mathpix_processor.py:189 - Starting conversion workflow for: papers/2020_grade12_maths_p1_mg.pdf
+2025-01-19 18:58:59,820 - INFO - mathpix_processor.py:190 - Conversion parameters: polling_interval=5s, timeout=600s
+2025-01-19 18:58:59,821 - INFO - mathpix_processor.py:63 - Attempting to upload PDF: papers/2020_grade12_maths_p1_mg.pdf
+2025-01-19 18:58:59,821 - INFO - mathpix_processor.py:92 - Sending PDF to Mathpix API using chunked upload
+2025-01-19 18:59:01,779 - INFO - mathpix_processor.py:105 - Upload successful. PDF ID: 2025_01_19_adee98d5a96d63168580g
+2025-01-19 18:59:02,399 - INFO - mathpix_processor.py:215 - Conversion in progress... Status: loaded
+2025-01-19 18:59:08,007 - INFO - mathpix_processor.py:208 - Conversion completed successfully
+2025-01-19 18:59:08,007 - INFO - mathpix_processor.py:151 - Downloading result for PDF ID: 2025_01_19_adee98d5a96d63168580g
+2025-01-19 18:59:08,983 - INFO - mathpix_processor.py:165 - Result downloaded successfully to: output/2025_01_19_adee98d5a96d63168580g.mmd
+2025-01-19 18:59:08,984 - INFO - mathpix_processor.py:220 - Conversion workflow completed successfully
+2025-01-19 18:59:08,984 - INFO - mathpix_processor.py:245 - Main workflow completed. Result saved to: output/2025_01_19_adee98d5a96d63168580g.mmd

@@ -68,7 +68,7 @@ class MathpixPDFConverter:
         
         # Default conversion options
         conversion_options = {
-            "conversion_formats": {"tex.zip": True},
+            "conversion_formats": {"tex.zip": True, "md": True},
             "math_inline_delimiters": ["$", "$"],
             "math_display_delimiters": ["$$", "$$"]
         }
@@ -151,12 +151,12 @@ class MathpixPDFConverter:
         logger.info(f"Downloading result for PDF ID: {pdf_id}")
         try:
             response = requests.get(
-                f"{self.config.base_url}/pdf/{pdf_id}.tex",
+                f"{self.config.base_url}/pdf/{pdf_id}.mmd",
                 headers=self.config.headers
             )
             response.raise_for_status()
             
-            output_path = Path(output_dir) / f"{pdf_id}_latex.zip"
+            output_path = Path(output_dir) / f"{pdf_id}.mmd"
             output_path.parent.mkdir(parents=True, exist_ok=True)
             
             with open(output_path, 'wb') as f:

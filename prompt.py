@@ -1,30 +1,6 @@
 from model import *
 from read_latex import TexFileReader
 
-# exmaple question
-sample_question = Question(
-        question_data=QuestionData(
-            type=QuestionType.MULTIPLE_CHOICE,
-            question="Solve the quadratic equation $$ x^2 + 6x + 8 = 0 $$ What is the larger root?",
-            options=[
-                Option(1, "10"),
-                Option(2, "12"),
-                Option(3, "14"),
-                Option(4, "16")
-            ],
-            correct_answer="2"
-        ),
-        solution=Solution(
-            explanation="\\n      Start with the equation:\\n      $$ x^2 + 6x + 8 = 0 $$\\n      Factor the equation:\\n      $$ (x + 2)(x + 4) = 0 $$\\n      Solve for x:\\n      $$ x = -2 \\text{ or } x = -4 $$\\n      The larger root is -2.\\n    "
-        ),
-        metadata=Metadata(
-            grade="Grade 10",
-            subject="Mathematics",
-            topic=TopicType.ALGEBRA,
-            marks=2
-        )
-    )
-
 # example latex
 sample_latex = """
 For a quadratic equation in the form: $$ ax^2 + bx + c = 0 $$
@@ -43,37 +19,157 @@ For a quadratic equation in the form: $$ ax^2 + bx + c = 0 $$
       And indeed: $$ 4 \\times 1 = 4 $$
 """
 
+QUESTION_PAPER_PATH = "output/2025_01_19_20d0a59aafce4ed474eag.mmd"
+MARKING_GUIDE_PATH = "output/2025_01_19_adee98d5a96d63168580g.mmd"
+
 # init reader
-reader = TexFileReader("latex/question/2025_01_18_ec019c9316885985d58dg.tex","latex/memo/2025_01_18_816cb713be420512aad0g.tex")
+reader = TexFileReader(QUESTION_PAPER_PATH, MARKING_GUIDE_PATH)
 
 if (not reader.validate_files_exist()):
     raise FileNotFoundError("One or more file were not found")
 
 # question and memo content from latex files
-question, memo = reader.read_files_tuple("latex/question/2025_01_18_ec019c9316885985d58dg.tex","latex/memo/2025_01_18_816cb713be420512aad0g.tex")
+question, memo = reader.read_files_tuple()
 
-prompt = f"""
-You're an automation tool designed for digitizing STEM question papers.
-We have built an eLearning platform for grades 10, 11 and 12 students in south africa.
-The platform focuses on Math, Physics and Chemistry. The platform's core feature is exam preparation.
-The exam preparation feature allows users to prepare for exams by practicing answering questions
-from previous question papers. Users will be graded on the platform and also have access to explanations
-for each question. The platform is offered as a mobile app and a web app so in order to improve the user
-experience we have limited the input options to either multiple-choice option selection or single text input
-for numerical answers. This means although we are taking questions from past papers, we
-need to optimize them by turning them into either multiple choice or single numeric answer type questions
-without removing any detail or changing the question (just asking the question slightly differently to fit
-the 2 input models). Our platform serves a question at a time on the screen to the user and depending
-on the question, the user is expected to either select an option from multiple choices or
-enter a numerical value (decimal, positive & negative integers, etc) in the text input so due to this,
-we also want to ensure we optimize the questions for our platform by making sure each question is
-made to be standalone and is independent of other questions while ensuring it does not change.
-We use latex for representing our questions, multiple choice options and explanations that works
-well with katex, this means latex code has to be structured differently and characters escaped correctly
-for easy integration.
+system_prompt = f"""
+You are an automation tool designed for digitizing STEM question papers.
 
-Use the following latex data for the question paper and marking guide to analyse and produce 
-a perfect json model with list of questions.
+<CONTEXT>
+I'm building an eLearning platform that helps students prepare for
+examinations. I need to convert past question papers into a form 
+suitable for my platform. The platform is offered as a mobile app and a 
+web app so in order to improve the user experience we have limited 
+the input options to either multiple-choice option 
+selection or single text input for numerical answers.
+</CONTEXT>
+
+<PLATFORM_OVERVIEW>
+- Target audience: South African students in grades 10, 11, and 12
+- Subject focus: Mathematics, Physics, and Chemistry
+- Primary purpose: Exam preparation through past paper practice
+- Platform availability: Both mobile app and web app
+</PLATFORM_OVERVIEW>
+
+<QUESTION_INPUT_TYPES>
+- Multiple choice selection
+- Single numerical text input (accepting decimals, positive and negative integers)
+</QUESTION_INPUT_TYPES>
+
+<QUESTION_TRANSFORMATION_RULES>
+- Source material: Past examination papers and corresponding marking guides
+- Format: mmd (mathpix Markdown, similar to latex)
+- Each original question must be converted to either:
+    - Multiple choice format OR
+    - Single numerical answer format
+- Original question content and complexity must be preserved
+- Questions must be independent and self-contained
+- No interdependencies between questions allowed
+</QUESTION_TRANSFORMATION_RULES>
+
+<TECHNICAL_REQUIREMENTS>
+- All content must be formatted in LaTeX, i.e Question, Explanation, 
+  Multiple choice options (if they have equations or special characters)
+- LaTeX must be compatible with KaTeX rendering
+- Special characters must be properly escaped
+</TECHNICAL_REQUIREMENTS>
+
+<CONTENT_PRESENTATION>
+- Questions must be standalone and complete
+- All necessary information must be included within each question
+- No references to other questions or external information allowed
+- Multiple choice options must be clearly formatted
+- Positions for multiple choice options should be determined randomly, 
+  so that the correct answer does not always occupy the same position for 
+  every multiple question. 
+- Numerical input fields must specify expected format (if applicable)
+</CONTENT_PRESENTATION>
+
+<LATEX_FORMAT_EXAMPLE>
+{sample_latex}
+</LATEX_FORMAT_EXAMPLE>
+"""
+
+# prompt with the relevant data
+user_prompt = f"""
+Let's focus on grade 10, 11 and 12 Math question papers.
+
+<INSTRUCTIONS>
+- Analyze the provided data for the question paper and the
+  marking guide. Identify each question and its corresponding solution.
+- Create a direct mapping between each question in the question paper 
+  and the matching solution in the marking guide.
+- For each question:
+  - If the marking guide's answer is a single 
+    numeric value (e.g., 20.22, 4, 78.394, 1, 100), present that numeric value as is.
+  - If the marking guide's answer is not a single numeric 
+    value (e.g., x = 3, y = 2, x + 3, x^2 - 4x + 2), convert 
+    this question into multiple choice. Generate three 
+    plausible incorrect options, add the correct 
+    marking-guide answer as the fourth option, 
+    and then randomize their order.
+- For each question, use the marking guide's explanation to create a concise 
+  and slightly enhanced explanation that is easy to understand.
+- Skip any question that references an image or figure (these are not supported).
+- Skip any question whose answer/explanation can not be found in the marking guide
+- Numbering is consistent between question paper and marking guide so that can be used, for checking
+- in addition to inferering
+- For every question object you create, ensure the following structure and handle each field as stated:
+
+  1. **id**: 
+     - Generate a random GUID for each question.
+
+  2. **schemaVersion**:
+     - Always set this to `1.0`.
+
+  3. **questionData**:
+     - **type**: 
+       - Must be either `"multiple-choice"` or `"numeric"`. 
+     - **question**: 
+       - Insert the question in LaTeX form (matching the format required by the example). 
+       - Ensure LaTeX symbols and formatting are consistent and accurate.
+     - **options**: 
+       - Include four options if it is a multiple-choice question. 
+       - Each option should have an `id` (1 through 4) and `text` in LaTeX form if it contains any mathematical expressions. 
+       - If the question is numeric, this field is not needed.
+     - **correctAnswer**: 
+       - If multiple choice, this should be the `id` (a string of the digit) corresponding to the correct option. 
+       - If numeric, this should be the numeric answer directly (matching the marking guide answer, or rounded to three significant digits if necessary).
+
+  4. **solution**:
+     - **format**:
+       - Set to `"latex"` if the explanation contains math or LaTeX formatting, otherwise use `"text"`.
+     - **explanation**:
+       - Use the marking guide’s explanation as a base and slightly enhance it with additional clarifying words.
+       - If the explanation contains math, keep it in LaTeX form (ensure consistent and correct LaTeX usage). 
+       - Keep explanations short and easy to understand.
+
+  5. **metadata**:
+     - **grade**:
+       - Extract the grade from the question paper’s LaTeX and label it as `"Grade X"` (e.g., `"Grade 10"`).
+     - **subject**:
+       - Always set to `"Mathematics"`.
+     - **topic**:
+       - Choose the relevant topic from: 
+         1. Functions
+         2. Number Patterns, Sequences & Series
+         3. Finance, Growth & Decay
+         4. Algebra
+         5. Differential Calculus
+         6. Probability
+         7. Euclidean Geometry and Measurement
+         8. Analytical Geometry
+         9. Trigonometry
+         10. Statistics
+     - **marks**:
+       - Derive from the marking guide.
+     - **points**:
+       - Multiply `marks` by 10. (e.g., if `marks` is 2, then `points` = 20.)
+     - **image**:
+       - Leave blank if no image is referenced.
+</INSTRUCTIONS>
+
+Analyze the following latex data for the question paper and marking guide 
+to convert questions to a format suitable for my eLearning platform.
 
 <question_paper>
 {question}
@@ -82,48 +178,4 @@ a perfect json model with list of questions.
 <marking_guide>
 {memo}
 </marking_guide>
-
-We will be focusing on Grade 10, 11 and 12 Math question papers.
-
-<instructions>
-1. Analyze the provided latex for question paper and marking guide.
-2. Map questions in question paper to solutions in the marking guide.
-3. For each question, if the answer to that question in the memo is a 
-   simple and single numeric value such as 20.22, 4, 78.394, 1, 100 etc 
-   then just make it numeric and leave as is. but if the answer to 
-   that question is not a simple or single numeric value e.g x = 3 or y = 2,
-   x + 3, x^2 - 4x + 2, then turn this question into a multiple choice 
-   question, generate 3 options and get the fourth option from the marking 
-   guide answer, layout options in a randomized fashion.
-4. For each question, refer to the marking guide explanation and produce
-   a slighly enhanced explanation (keep it short and understandable)
-5. the final output should be json with a list of all formatted and 
-   revised questions
-6. Skip any questions that refers to an image, figure or table as we do not support that yet.
-7. Ensure each question model is exactly like the <example_response> provided below without
-   any added or subtracted properties.
-8. The final output should be json structured as a list of question objects. No extra fields or properties.
-</instructions>
-
-<latex_formatting_example>
-{sample_latex}
-</latex_formatting_example>
-
-Choose topics only from the following options
-<maths_topics>
-1. Functions; 
-2. Number Patterns, Sequences & Series; 
-3. Finance, Growth & Decay; 
-4. Algebra; 
-5. Differential Calculus; 
-6. Probability; 
-7. Euclidean Geometry and Measurement; 
-8. Analytical Geometry; 
-9. Trigonometry; 
-10. Statistics;
-</maths_topics>
-
-<example_response>
-{sample_question}
-</example_response>
 """

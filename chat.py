@@ -1,16 +1,22 @@
 from openai import OpenAI
+from json_encoder import save_to_json_file
+from prompt import *
+
 client = OpenAI()
 
-completion = client.chat.completions.create(
-    model="o1-mini-2024-09-12",
+client.beta
+
+completion = client.beta.chat.completions.parse(
+    model="gpt-4o-mini",
     messages=[
-        {"role": "system", "content": "You are a helpful assistant."},
-        {
-            "role": "user",
-            "content": "Write a haiku about recursion in programming."
-        }
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": user_prompt}
     ],
-    
+    response_format=Questions
 )
 
-print(completion.choices[0].message.content)
+questions = completion.choices[0].message.parsed
+
+save_to_json_file(questions, "questions.json")
+
+print(questions)

@@ -1,6 +1,6 @@
 from enum import Enum
 from typing import List
-from pydantic import BaseModel, Field, computed_field
+from pydantic import BaseModel, Field
 from uuid import uuid4
 
 class QuestionType(str, Enum):
@@ -30,23 +30,23 @@ class QuestionData(BaseModel):
     options: List[Option] = Field(default_factory=list)
 
 class Solution(BaseModel):
-    format: str = "latex"
-    explanation: str = ""
+    format: str
+    explanation: str
 
 class Metadata(BaseModel):
     grade: str
     subject: str
     topic: TopicType
     marks: int
-    image: str = ""
-    
-    @computed_field
-    def points(self) -> int:
-        return self.marks * 10
+    points: int
+    image: str
 
 class Question(BaseModel):
     question_data: QuestionData
     solution: Solution
     metadata: Metadata
     id: str = Field(default_factory=lambda: str(uuid4()))
-    schema_version: float = 1.0
+    schema_version: float
+
+class Questions(BaseModel):
+    questions: list[Question]

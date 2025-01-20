@@ -14,7 +14,7 @@ message = client.messages.create(
             "content": [
                 {
                     "type": "text",
-                    "text": prompt
+                    "text": user_prompt
                 }
             ]
         }
