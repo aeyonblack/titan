@@ -1,4 +1,6 @@
-from model.model import *
+import sys
+from pathlib import Path
+sys.path.append(str(Path(__file__).parent.parent))
 from utils.read_latex import TexFileReader
 
 # example latex
@@ -19,8 +21,8 @@ For a quadratic equation in the form: $$ ax^2 + bx + c = 0 $$
       And indeed: $$ 4 \\times 1 = 4 $$
 """
 
-QUESTION_PAPER = "chunk/questions/question_1.tex"
-MARKING_GUIDE_PATH = "chunk/marking_guide/question_1.tex"
+QUESTION_PAPER = "../data/chunk/questions/question_1.tex"
+MARKING_GUIDE_PATH = "../data/chunk/marking_guide/question_1.tex"
 
 # init reader
 reader = TexFileReader(QUESTION_PAPER, MARKING_GUIDE_PATH)
@@ -34,7 +36,8 @@ question, memo = reader.read_files_tuple()
 system_prompt = f"""
 You are an automation tool designed for digitizing STEM question papers.
 Respond only in json as provided in the example response. Ensure response is 
-between xml tags.
+between xml tags. Please also make sure you parse every single question in
+the latex file, do not leave out questions, unless told to do so.
 """
 
 # prompt with the relevant data
@@ -44,6 +47,8 @@ user_prompt = f"""
 - For each question:
   - If the marking guide's answer is a single 
     numeric value (e.g., 20.22, 4, 78.394, 1, 100), present that numeric value as is.
+    but if an answer looks like, `x = 3 or x = -1`, especially for roots of equations
+    when solving for x where x has 2 or more correct answers, turn the question to multiple-choice
   - If the marking guide's answer is not a single numeric 
     value (e.g., x = 3, y = 2, x + 3, x^2 - 4x + 2), convert 
     this question into multiple choice. Generate three 
@@ -100,6 +105,16 @@ user_prompt = f"""
        - Skip questions that reference an image or figure
 </INSTRUCTIONS>
 
+<CONTENT_PRESENTATION>
+- Questions must be standalone and complete
+- All necessary information must be included within each question
+- No references to other questions or external information allowed
+- Multiple choice options must be clearly formatted
+- Positions for multiple choice options should be determined randomly, 
+  so that the correct answer does not always occupy the same position for 
+  every multiple-choice question. 
+</CONTENT_PRESENTATION>
+
 Strictly use this format, convert the latex from question data to 
 be as close to this format as possible, for equations use only '$$ equation $$', example: ' $$ sin(\theta) $$'
 keep it simple
@@ -147,6 +162,7 @@ The json should be in the form provided below
 Analyze the following latex data for the question paper and marking guide 
 to convert questions to a format suitable for my eLearning platform.
 
+Ensure every single one of these questions are parsed, use chain of thought.
 <QUESTION>
 {question}
 </QUESTION>

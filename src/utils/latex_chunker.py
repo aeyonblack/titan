@@ -9,7 +9,7 @@ class DocumentType(Enum):
     MARKING_GUIDE = "marking_guide"
 
 class LatexChunker:
-    def __init__(self, output_dir: str = "chunk"):
+    def __init__(self, output_dir: str = "../data/chunk"):
         self.output_dir = Path(output_dir)
         self.question_pattern = re.compile(r'\\section\*\{QUESTION\s+(\d+)\}(.*?)(?=\\section\*\{QUESTION\s+\d+\}|\\end\{document\})', re.DOTALL)
 
@@ -54,8 +54,8 @@ def main():
     chunker = LatexChunker()
 
     test_files = [
-        "latex/question/2025_01_18_ec019c9316885985d58dg.tex",
-        "latex/memo/2025_01_18_816cb713be420512aad0g.tex"
+        "../data/latex/question/2025_01_18_ec019c9316885985d58dg.tex",
+        "../data/latex/memo/2025_01_18_816cb713be420512aad0g.tex"
     ]
 
     for file in  test_files: 
