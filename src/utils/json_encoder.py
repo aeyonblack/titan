@@ -3,7 +3,7 @@ from enum import Enum
 from typing import Any, List
 from pydantic import BaseModel
 
-from model import *
+from model.model import *
 
 class EnhancedJSONEncoder(json.JSONEncoder):
     """Custom JSON encoder to handle Pydantic models and Enums"""

@@ -1,6 +1,6 @@
 from openai import OpenAI
-from json_encoder import save_to_json_file
-from prompt import *
+from utils.json_encoder import save_to_json_file
+from api.prompt import *
 
 client = OpenAI()
 

@@ -1,0 +1,57 @@
+old = """
+<CONTEXT>
+I'm building an eLearning platform that helps students prepare for
+examinations. I need to convert past question papers into a form 
+suitable for my platform. The platform is offered as a mobile app and a 
+web app so in order to improve the user experience we have limited 
+the input options to either multiple-choice option 
+selection or single text input for numerical answers.
+</CONTEXT>
+
+<PLATFORM_OVERVIEW>
+- Target audience: South African students in grades 10, 11, and 12
+- Subject focus: Mathematics, Physics, and Chemistry
+- Primary purpose: Exam preparation through past paper practice
+- Platform availability: Both mobile app and web app
+</PLATFORM_OVERVIEW>
+
+<QUESTION_INPUT_TYPES>
+- Multiple choice selection
+- Single numerical text input (accepting decimals, positive and negative integers)
+</QUESTION_INPUT_TYPES>
+
+<QUESTION_TRANSFORMATION_RULES>
+- Source material: Past examination papers and corresponding marking guides
+- Format: mmd (mathpix Markdown, similar to latex)
+- Each original question must be converted to either:
+    - Multiple choice format OR
+    - Single numerical answer format
+- Original question content and complexity must be preserved
+- Questions must be independent and self-contained
+- No interdependencies between questions allowed
+</QUESTION_TRANSFORMATION_RULES>
+
+<TECHNICAL_REQUIREMENTS>
+- All content must be formatted in LaTeX, i.e Question, Explanation, 
+  Multiple choice options (if they have equations or special characters)
+- LaTeX must be compatible with KaTeX rendering
+- Special characters must be properly escaped
+</TECHNICAL_REQUIREMENTS>
+
+<CONTENT_PRESENTATION>
+- Questions must be standalone and complete
+- All necessary information must be included within each question
+- No references to other questions or external information allowed
+- Multiple choice options must be clearly formatted
+- Positions for multiple choice options should be determined randomly, 
+  so that the correct answer does not always occupy the same position for 
+  every multiple question. 
+- Numerical input fields must specify expected format (if applicable)
+</CONTENT_PRESENTATION>
+
+Strictly use this latex format, convert the latex from question data to 
+be as close to this format as possible
+<LATEX_FORMAT_EXAMPLE>
+{sample_latex}
+</LATEX_FORMAT_EXAMPLE>
+"""

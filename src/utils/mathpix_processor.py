@@ -56,6 +56,72 @@ class MathpixPDFConverter:
         logger.info("Initializing MathpixPDFConverter")
         self.config = config
 
+    def process_image(self, image_path: str, options: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+        """
+        Process an image file using Mathpix API for LaTeX conversion
+        
+        Args:
+            image_path: Path to input image file
+            options: Conversion options for Mathpix API
+            
+        Returns:
+            API response containing LaTeX conversion
+        """
+        logger.info(f"Processing image: {image_path}")
+        
+        if not os.path.exists(image_path):
+            logger.error(f"Image file not found: {image_path}")
+            raise FileNotFoundError(f"Image file not found: {image_path}")
+        
+        # Default conversion options for images
+        conversion_options = {
+            "math_inline_delimiters": ["$", "$"],
+            "math_display_delimiters": ["$$", "$$"],
+            "formats": ["text", "latex"]
+        }
+        
+        # Update with user-provided options if any
+        if options:
+            logger.debug(f"Using custom conversion options: {options}")
+            conversion_options.update(options)
+        
+        try:
+            with open(image_path, 'rb') as image_file:
+                # Remove Content-Type from headers for multipart upload
+                headers = self.config.headers.copy()
+                headers.pop('Content-Type', None)
+                
+                files = {
+                    'file': ('image.jpg', image_file, 'image/jpeg'),
+                }
+                
+                logger.info("Sending image to Mathpix API")
+                response = requests.post(
+                    f"{self.config.base_url}/text",
+                    headers=headers,
+                    files=files,
+                    data={
+                        "options_json": json.dumps(conversion_options)
+                    }
+                )
+                
+                response.raise_for_status()
+                result = response.json()
+                
+                # Save the LaTeX output to a file
+                output_path = Path(image_path).parent / f"{Path(image_path).stem}_latex.txt"
+                with open(output_path, 'w', encoding='utf-8') as f:
+                    f.write(result.get('text', ''))
+                
+                logger.info(f"Image processing successful. Output saved to: {output_path}")
+                return result
+                
+        except requests.exceptions.RequestException as e:
+            logger.error(f"Image processing failed: {str(e)}")
+            if hasattr(e.response, 'text'):
+                logger.error(f"Error response: {e.response.text}")
+            raise
+
     def upload_pdf(self, pdf_path: str, options: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
         """
         Upload PDF file to Mathpix for conversion using chunked upload
@@ -68,7 +134,7 @@ class MathpixPDFConverter:
         
         # Default conversion options
         conversion_options = {
-            "conversion_formats": {"tex.zip": True, "md": True},
+            "conversion_formats": {"tex.zip": True},
             "math_inline_delimiters": ["$", "$"],
             "math_display_delimiters": ["$$", "$$"]
         }
@@ -151,12 +217,12 @@ class MathpixPDFConverter:
         logger.info(f"Downloading result for PDF ID: {pdf_id}")
         try:
             response = requests.get(
-                f"{self.config.base_url}/pdf/{pdf_id}.mmd",
+                f"{self.config.base_url}/pdf/{pdf_id}.tex",
                 headers=self.config.headers
             )
             response.raise_for_status()
             
-            output_path = Path(output_dir) / f"{pdf_id}.mmd"
+            output_path = Path(output_dir) / f"{pdf_id}_latex.zip"
             output_path.parent.mkdir(parents=True, exist_ok=True)
             
             with open(output_path, 'wb') as f:
@@ -225,7 +291,7 @@ class MathpixPDFConverter:
             raise
 
 def main():
-    """Example usage of the MathpixPDFConverter"""
+    """Example usage of the MathpixPDFConverter with file type selection"""
     try:
         # Initialize configuration
         config = MathpixConfig(
@@ -236,14 +302,28 @@ def main():
         # Create converter instance
         converter = MathpixPDFConverter(config)
         
-        # Convert PDF with increased timeout
-        result_path = converter.convert_pdf(
-            pdf_path="papers/2020_grade12_maths_p1_mg.pdf",
-            output_dir="output",
-            timeout=600  # Increased timeout for larger files
-        )
-        logger.info(f"Main workflow completed. Result saved to: {result_path}")
+        # Get file type choice from user
+        file_type = input("Enter file type to process (pdf/image): ").lower()
+        file_path = input("Enter the file path: ")
         
+        if file_type == "pdf":
+            # Convert PDF with increased timeout
+            result_path = converter.convert_pdf(
+                pdf_path=file_path,
+                output_dir="output",
+                timeout=600  # Increased timeout for larger files
+            )
+            logger.info(f"PDF conversion completed. Result saved to: {result_path}")
+        
+        elif file_type == "image":
+            # Process image
+            result = converter.process_image(image_path=file_path)
+            logger.info(f"Image processing completed:\n{result}")
+        
+        else:
+            logger.error("Invalid file type. Please choose 'pdf' or 'image'")
+            raise ValueError("Invalid file type")
+            
     except Exception as e:
         logger.error(f"Main workflow failed: {str(e)}")
         raise

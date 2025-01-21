@@ -10,11 +10,7 @@ venv/
 .env/
 .venv/
 
-papers/
-output/
-latex/
-chunk/
-temp/
+data/
 
 # Distribution / packaging
 *.egg-info/

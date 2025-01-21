@@ -1,44 +1,53 @@
-2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
-2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:189 - Starting conversion workflow for: papers/2020_grade12_maths_p1.pdf
-2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:190 - Conversion parameters: polling_interval=5s, timeout=600s
-2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:63 - Attempting to upload PDF: papers/2020_grade12_maths_p1.pdf
-2025-01-19 18:49:11,795 - INFO - mathpix_processor.py:92 - Sending PDF to Mathpix API using chunked upload
-2025-01-19 18:49:13,435 - INFO - mathpix_processor.py:105 - Upload successful. PDF ID: unknown
-2025-01-19 18:49:13,436 - ERROR - mathpix_processor.py:224 - Conversion workflow failed: 'pdf_id'
-2025-01-19 18:49:13,436 - ERROR - mathpix_processor.py:248 - Main workflow failed: 'pdf_id'
-2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
-2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:189 - Starting conversion workflow for: papers/2020_grade12_maths_p1_mg.pdf
-2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:190 - Conversion parameters: polling_interval=5s, timeout=600s
-2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:63 - Attempting to upload PDF: papers/2020_grade12_maths_p1_mg.pdf
-2025-01-19 18:51:57,990 - INFO - mathpix_processor.py:92 - Sending PDF to Mathpix API using chunked upload
-2025-01-19 18:51:59,841 - INFO - mathpix_processor.py:105 - Upload successful. PDF ID: 2025_01_19_838e15385e5a79a51d16g
-2025-01-19 18:52:00,232 - INFO - mathpix_processor.py:215 - Conversion in progress... Status: loaded
-2025-01-19 18:52:06,018 - INFO - mathpix_processor.py:208 - Conversion completed successfully
-2025-01-19 18:52:06,019 - INFO - mathpix_processor.py:151 - Downloading result for PDF ID: 2025_01_19_838e15385e5a79a51d16g
-2025-01-19 18:52:08,326 - INFO - mathpix_processor.py:165 - Result downloaded successfully to: output/2025_01_19_838e15385e5a79a51d16g_latex.zip
-2025-01-19 18:52:08,326 - INFO - mathpix_processor.py:220 - Conversion workflow completed successfully
-2025-01-19 18:52:08,327 - INFO - mathpix_processor.py:245 - Main workflow completed. Result saved to: output/2025_01_19_838e15385e5a79a51d16g_latex.zip
-2025-01-19 18:56:56,394 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
-2025-01-19 18:56:56,395 - INFO - mathpix_processor.py:189 - Starting conversion workflow for: papers/2020_grade12_maths_p1.pdf
-2025-01-19 18:56:56,395 - INFO - mathpix_processor.py:190 - Conversion parameters: polling_interval=5s, timeout=600s
-2025-01-19 18:56:56,395 - INFO - mathpix_processor.py:63 - Attempting to upload PDF: papers/2020_grade12_maths_p1.pdf
-2025-01-19 18:56:56,395 - INFO - mathpix_processor.py:92 - Sending PDF to Mathpix API using chunked upload
-2025-01-19 18:56:58,420 - INFO - mathpix_processor.py:105 - Upload successful. PDF ID: 2025_01_19_20d0a59aafce4ed474eag
-2025-01-19 18:56:59,039 - INFO - mathpix_processor.py:215 - Conversion in progress... Status: loaded
-2025-01-19 18:57:04,673 - INFO - mathpix_processor.py:208 - Conversion completed successfully
-2025-01-19 18:57:04,674 - INFO - mathpix_processor.py:151 - Downloading result for PDF ID: 2025_01_19_20d0a59aafce4ed474eag
-2025-01-19 18:57:05,335 - INFO - mathpix_processor.py:165 - Result downloaded successfully to: output/2025_01_19_20d0a59aafce4ed474eag.mmd
-2025-01-19 18:57:05,335 - INFO - mathpix_processor.py:220 - Conversion workflow completed successfully
-2025-01-19 18:57:05,335 - INFO - mathpix_processor.py:245 - Main workflow completed. Result saved to: output/2025_01_19_20d0a59aafce4ed474eag.mmd
-2025-01-19 18:58:59,820 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
-2025-01-19 18:58:59,820 - INFO - mathpix_processor.py:189 - Starting conversion workflow for: papers/2020_grade12_maths_p1_mg.pdf
-2025-01-19 18:58:59,820 - INFO - mathpix_processor.py:190 - Conversion parameters: polling_interval=5s, timeout=600s
-2025-01-19 18:58:59,821 - INFO - mathpix_processor.py:63 - Attempting to upload PDF: papers/2020_grade12_maths_p1_mg.pdf
-2025-01-19 18:58:59,821 - INFO - mathpix_processor.py:92 - Sending PDF to Mathpix API using chunked upload
-2025-01-19 18:59:01,779 - INFO - mathpix_processor.py:105 - Upload successful. PDF ID: 2025_01_19_adee98d5a96d63168580g
-2025-01-19 18:59:02,399 - INFO - mathpix_processor.py:215 - Conversion in progress... Status: loaded
-2025-01-19 18:59:08,007 - INFO - mathpix_processor.py:208 - Conversion completed successfully
-2025-01-19 18:59:08,007 - INFO - mathpix_processor.py:151 - Downloading result for PDF ID: 2025_01_19_adee98d5a96d63168580g
-2025-01-19 18:59:08,983 - INFO - mathpix_processor.py:165 - Result downloaded successfully to: output/2025_01_19_adee98d5a96d63168580g.mmd
-2025-01-19 18:59:08,984 - INFO - mathpix_processor.py:220 - Conversion workflow completed successfully
-2025-01-19 18:59:08,984 - INFO - mathpix_processor.py:245 - Main workflow completed. Result saved to: output/2025_01_19_adee98d5a96d63168580g.mmd
+2025-01-20 11:54:13,855 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 11:54:28,103 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/2025_01_18_816cb713be420512aad0g-07.jpg
+2025-01-20 11:54:28,104 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 11:54:32,351 - INFO - mathpix_processor.py:323 - Image processing completed:
+{'request_id': '2025_01_20_da6a81b4fe9f3590e5a9g', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 1574, 'image_width': 1632, 'confidence': 0.9522193546433015, 'confidence_rate': 0.9990813175158796, 'text': '\\begin{tabular}{|c|c|c|}\n\\hline 3.1 & \\begin{tabular}{l}\n$$\\begin{array}{l}\nS_{n}>31 \\\\\n\\therefore \\frac{16\\left(1-\\left(\\frac{1}{2}\\right)^{n}\\right)}{1-\\left(\\frac{1}{2}\\right)}>31 \\\\\n\\left(1-\\left(\\frac{1}{2}\\right)^{n}\\right)>\\frac{31}{32} \\\\\n-\\left(\\frac{1}{2}\\right)^{n}>-\\frac{1}{32} \\\\\n-\\left(\\frac{1}{2}\\right)^{n}>-\\left(\\frac{1}{2}\\right)^{5} \\\\\n\\therefore n>5 \\text { or } n \\geq 6\n\\end{array}$$ \\\\\nANSWER ONLY: FULL MARKS\n\\end{tabular} & \\begin{tabular}{l}\n$\\checkmark$ correct substitution into correct formula \\\\\n$\\checkmark$ simplification $\\left(-\\frac{1}{32}\\right)$ \\\\\ncorrect answers\n\\end{tabular} \\\\\n\\hline 3.2 & $$\\begin{array}{l}\nS_{\\infty}=\\frac{a}{1-r} \\\\\nS_{\\infty}=\\frac{16}{1-\\frac{1}{2}} \\\\\nS_{\\infty}=32\n\\end{array}$$ & \\begin{tabular}{l}\n$\\checkmark$ correct substitution into correct formula \\\\\nanswer\n\\end{tabular} \\\\\n\\hline & & [5] \\\\\n\\hline\n\\end{tabular}'}
+2025-01-20 11:59:22,121 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 11:59:32,670 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/2025_01_18_816cb713be420512aad0g-07.jpg
+2025-01-20 11:59:32,671 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 11:59:42,992 - INFO - mathpix_processor.py:116 - Image processing successful. Output saved to: chunk/img/2025_01_18_816cb713be420512aad0g-07_latex.txt
+2025-01-20 11:59:42,993 - INFO - mathpix_processor.py:321 - Image processing completed:
+{'request_id': '2025_01_20_d125c43dbd93031797ebg', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 1574, 'image_width': 1632, 'confidence': 0.9522193546433015, 'confidence_rate': 0.9990813175158796, 'text': '\\begin{tabular}{|c|c|c|}\n\\hline 3.1 & \\begin{tabular}{l}\n$$\\begin{array}{l}\nS_{n}>31 \\\\\n\\therefore \\frac{16\\left(1-\\left(\\frac{1}{2}\\right)^{n}\\right)}{1-\\left(\\frac{1}{2}\\right)}>31 \\\\\n\\left(1-\\left(\\frac{1}{2}\\right)^{n}\\right)>\\frac{31}{32} \\\\\n-\\left(\\frac{1}{2}\\right)^{n}>-\\frac{1}{32} \\\\\n-\\left(\\frac{1}{2}\\right)^{n}>-\\left(\\frac{1}{2}\\right)^{5} \\\\\n\\therefore n>5 \\text { or } n \\geq 6\n\\end{array}$$ \\\\\nANSWER ONLY: FULL MARKS\n\\end{tabular} & \\begin{tabular}{l}\n$\\checkmark$ correct substitution into correct formula \\\\\n$\\checkmark$ simplification $\\left(-\\frac{1}{32}\\right)$ \\\\\ncorrect answers\n\\end{tabular} \\\\\n\\hline 3.2 & $$\\begin{array}{l}\nS_{\\infty}=\\frac{a}{1-r} \\\\\nS_{\\infty}=\\frac{16}{1-\\frac{1}{2}} \\\\\nS_{\\infty}=32\n\\end{array}$$ & \\begin{tabular}{l}\n$\\checkmark$ correct substitution into correct formula \\\\\nanswer\n\\end{tabular} \\\\\n\\hline & & [5] \\\\\n\\hline\n\\end{tabular}'}
+2025-01-20 18:31:25,139 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 18:31:32,804 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/2025_01_18_816cb713be420512aad0g-05.jpg
+2025-01-20 18:31:32,805 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 18:31:37,018 - INFO - mathpix_processor.py:116 - Image processing successful. Output saved to: chunk/img/2025_01_18_816cb713be420512aad0g-05_latex.txt
+2025-01-20 18:31:37,019 - INFO - mathpix_processor.py:321 - Image processing completed:
+{'request_id': '2025_01_20_e30bfdf25872670b226dg', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 2294, 'image_width': 1617, 'error': 'Content not found', 'error_info': {'id': 'image_no_content', 'message': 'Content not found'}, 'line_data': [{'type': 'table', 'cnt': [[0, 2290], [0, 0], [1613, 0], [1613, 2290]], 'included': False, 'is_printed': True, 'is_handwritten': False, 'table_fallback': True, 'error_id': 'math_confidence'}]}
+2025-01-20 18:34:19,733 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 18:34:24,602 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/Screenshot 2025-01-20 183333.png
+2025-01-20 18:34:24,603 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 18:34:26,620 - INFO - mathpix_processor.py:116 - Image processing successful. Output saved to: chunk/img/Screenshot 2025-01-20 183333_latex.txt
+2025-01-20 18:34:26,621 - INFO - mathpix_processor.py:321 - Image processing completed:
+{'request_id': '2025_01_20_aa846b666de482aa56eag', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 523, 'image_width': 573, 'confidence': 0.99365234375, 'confidence_rate': 0.9978796217571838, 'text': '$2 a=2$\n$a=1$\n$3 a+b=6$\n$3(1)+b=6$\n$b=3$\n$$\\begin{array}{l}\na+b+c=1 \\\\\n1+3+c=1 \\\\\nc=-3 \\\\\nT_{n}=n^{2}+3 n-3\n\\end{array}$$'}
+2025-01-20 18:36:16,250 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 18:36:19,269 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/Screenshot 2025-01-20 183541.png
+2025-01-20 18:36:19,269 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 18:36:21,748 - INFO - mathpix_processor.py:116 - Image processing successful. Output saved to: chunk/img/Screenshot 2025-01-20 183541_latex.txt
+2025-01-20 18:36:21,749 - INFO - mathpix_processor.py:321 - Image processing completed:
+{'request_id': '2025_01_20_79dbd22a45eb262ca16bg', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 532, 'image_width': 973, 'confidence': 0, 'confidence_rate': 0, 'latex_styled': '\\text { 2.1.2 }', 'text': '2.1.2\n\\begin{tabular}{|c|c|}\n\\hline & $\\checkmark$ second difference \\\\\n\\hline $2 a=2$ & \\\\\n\\hline $a=1$ & $\\checkmark \\quad a=1$ \\\\\n\\hline $3 a+b=6$ & \\\\\n\\hline $3(1)+b=6$ & \\\\\n\\hline $b=3$ & $\\checkmark \\quad b=3$ \\\\\n\\hline $a+b+c=1$ & \\\\\n\\hline $1+3+c=1$ & \\\\\n\\hline $c=-3$ & $\\checkmark \\quad c=-3$ \\\\\n\\hline $T_{n}=n^{2}+3 n-3$ & \\\\\n\\hline\n\\end{tabular}'}
+2025-01-20 18:40:19,345 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 18:40:22,118 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/Screenshot 2025-01-20 183918.png
+2025-01-20 18:40:22,118 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 18:40:26,300 - INFO - mathpix_processor.py:116 - Image processing successful. Output saved to: chunk/img/Screenshot 2025-01-20 183918_latex.txt
+2025-01-20 18:40:26,301 - INFO - mathpix_processor.py:321 - Image processing completed:
+{'request_id': '2025_01_20_722e9c42dbe2abe21bbcg', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 1374, 'image_width': 976, 'error': 'Content not found', 'error_info': {'id': 'image_no_content', 'message': 'Content not found'}, 'line_data': [{'type': 'table', 'cnt': [[0, 1372], [0, 0], [975, 0], [975, 1372]], 'included': False, 'is_printed': True, 'is_handwritten': False, 'table_fallback': True, 'error_id': 'math_confidence'}]}
+2025-01-20 18:46:40,456 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 18:46:45,460 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/Screenshot 2025-01-20 184356.png
+2025-01-20 18:46:45,460 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 18:46:50,869 - INFO - mathpix_processor.py:116 - Image processing successful. Output saved to: chunk/img/Screenshot 2025-01-20 184356_latex.txt
+2025-01-20 18:46:50,869 - INFO - mathpix_processor.py:321 - Image processing completed:
+{'request_id': '2025_01_20_d7f452d432ba8fd84587g', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 768, 'image_width': 966, 'confidence': 0.594735860824585, 'confidence_rate': 0.9833809559556076, 'text': '\\begin{tabular}{|c|c|c|}\n\\hline 2.1.3 & $$\\begin{array}{l}\nW_{n}=2 n+4 \\\\\n50=2 n+4 \\\\\n46=2 n \\\\\nn=23 \\\\\nT_{23}=23^{2}+3(23)-3 \\\\\n=595\n\\end{array}$$ & \\begin{tabular}{l}\n$\\checkmark W_{n}=2 n+4$ \\\\\n$\\checkmark$ equating to 50 \\\\\n$\\checkmark n=23$ \\\\\n$\\checkmark$ substitution \\\\\n$\\checkmark$ answer\n\\end{tabular} \\\\\n\\hline 2.2.1 & $T_{191}=0$ & $\\checkmark$ answer \\\\\n\\hline 2.2.2 & $$\\begin{array}{l}\n-\\frac{1}{2} ; \\frac{1}{2} ; \\frac{3}{2} \\ldots .250 \\text { terms } \\\\\nd=1 \\\\\nS_{250}=\\frac{250}{2}\\left[2\\left(-\\frac{1}{2}\\right)+(250-1)(1)\\right] \\\\\nS_{250}=31000 \\\\\n\\therefore 0+-\\frac{1}{2}+0+\\frac{1}{2}+0+\\frac{3}{2} \\ldots \\text { to } 500 \\text { terms } \\\\\nS_{500}=31000\n\\end{array}$$ & \\begin{tabular}{l}\n$\\checkmark$ value of $d$ \\\\\ncorrect sub. into correct formula \\\\\n$\\checkmark \\quad S_{250}=31000$ \\\\\n$\\checkmark$ answer\n\\end{tabular} \\\\\n\\hline\n\\end{tabular}'}
+2025-01-20 18:49:42,799 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 18:49:50,291 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/2025_01_18_816cb713be420512aad0g-04.jpg
+2025-01-20 18:49:50,291 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 18:49:53,252 - INFO - mathpix_processor.py:116 - Image processing successful. Output saved to: chunk/img/2025_01_18_816cb713be420512aad0g-04_latex.txt
+2025-01-20 18:49:53,253 - INFO - mathpix_processor.py:321 - Image processing completed:
+{'request_id': '2025_01_20_4c9e870b01522967c7c2g', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 1118, 'image_width': 1714, 'error': 'Content not found', 'error_info': {'id': 'image_no_content', 'message': 'Content not found'}, 'line_data': [{'type': 'table', 'cnt': [[0, 1115], [0, 0], [1713, 0], [1713, 1115]], 'included': False, 'is_printed': True, 'is_handwritten': False, 'table_fallback': True, 'error_id': 'math_confidence'}]}
+2025-01-20 18:51:47,746 - INFO - mathpix_processor.py:56 - Initializing MathpixPDFConverter
+2025-01-20 18:51:52,726 - INFO - mathpix_processor.py:70 - Processing image: chunk/img/Screenshot 2025-01-20 185041.png
+2025-01-20 18:51:52,726 - INFO - mathpix_processor.py:98 - Sending image to Mathpix API
+2025-01-20 18:51:55,854 - INFO - mathpix_processor.py:116 - Image processing successful. Output saved to: chunk/img/Screenshot 2025-01-20 185041_latex.txt
+2025-01-20 18:51:55,854 - INFO - mathpix_processor.py:321 - Image processing completed:
+{'request_id': '2025_01_20_02fc256b03a7f7f44ef7g', 'version': 'RSK-M136p1', 'is_printed': True, 'is_handwritten': False, 'auto_rotate_confidence': 0, 'auto_rotate_degrees': 0, 'image_height': 964, 'image_width': 1500, 'confidence': 0.9640508133452386, 'confidence_rate': 0.9990370093727945, 'latex_styled': '\\begin{array}{l}\n\\therefore y=x+13 \\ldots \\text { (1) } \\quad \\sqrt{2-x}=y-3 \\ldots \\text { (2) }\\\\\n\\text { Sub for } y \\text { into equation } 2\\\\\n\\begin{array}{l}\n\\sqrt{2-x}=x+13-3 \\\\\n\\sqrt{2-x}=x+10 \\\\\n2-x=x^{2}+20 x+100 \\\\\n0=x^{2}+21 x+98 \\\\\n0=(x+14)(x+7) \\\\\nx=-14 \\quad \\text { OR } \\quad x=-7 \\\\\ny \\neq-1 \\quad \\text { OR } \\quad y=6\n\\end{array}\n\\end{array}', 'text': '$$\\therefore y=x+13 \\ldots \\text { (1) } \\quad \\sqrt{2-x}=y-3 \\ldots \\text { (2) }$$\n\nSub for $y$ into equation 2\n$$\\begin{array}{l}\n\\sqrt{2-x}=x+13-3 \\\\\n\\sqrt{2-x}=x+10 \\\\\n2-x=x^{2}+20 x+100 \\\\\n0=x^{2}+21 x+98 \\\\\n0=(x+14)(x+7) \\\\\nx=-14 \\quad \\text { OR } \\quad x=-7 \\\\\ny \\neq-1 \\quad \\text { OR } \\quad y=6\n\\end{array}$$'}

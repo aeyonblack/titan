@@ -1,13 +1,13 @@
 import anthropic
-from prompt import *
+from api.prompt import *
 
 client = anthropic.Anthropic()
 
 message = client.messages.create(
-    model="claude-3-opus-20240229",
+    model="claude-3-5-sonnet-20241022",
     max_tokens=4096,
     temperature=0,
-    system="Only reply with json, no extra words or text, just the correct json format, a list of question objects as provided in the message prompt.",
+    system=system_prompt,
     messages=[
         {
             "role": "user",
@@ -20,5 +20,7 @@ message = client.messages.create(
         }
     ]
 )
+
+print(message)
 
 print(message.content)
