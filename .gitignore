@@ -19,7 +19,7 @@ build/
 
 # IDE/Editor specific files (optional)
 # Uncomment if you use one of these editors
-# .vscode/
+.vscode/
 # .idea/
 # *.sublime-project
 # *.sublime-workspace

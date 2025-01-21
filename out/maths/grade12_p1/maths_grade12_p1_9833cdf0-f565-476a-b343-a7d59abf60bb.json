@@ -1,0 +1,156 @@
+{
+  "questions": [
+    {
+      "id": "f8d2e4a1-b3c9-4f12-9e8d-7c2a34b5d6e8",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Solve for x: $$ 3x^2 + 5x = 7 $$ (correct to TWO decimal places)",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ x = 0.91 \\text{ or } x = -2.57 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ x = 0.90 \\text{ or } x = -2.56 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ x = 0.92 \\text{ or } x = -2.58 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ x = 0.89 \\text{ or } x = -2.55 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Rearrange to standard form: $$ 3x^2 + 5x - 7 = 0 $$ Using quadratic formula: $$ x = \\frac{-5 \\pm \\sqrt{25-4(3)(-7)}}{2(3)} = \\frac{-5 \\pm \\sqrt{109}}{6} $$ Therefore $$ x = 0.91 \\text{ or } x = -2.57 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "marks": 4,
+        "points": 40
+      }
+    },
+    {
+      "id": "a7c9e5b2-d4f6-4e8a-9b3c-1d2e3f4a5b6c",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Solve for x: $$ 2x^2 = 9x + 5 $$",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ x = -\\frac{1}{2} \\text{ or } x = 5 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ x = \\frac{1}{2} \\text{ or } x = 4 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ x = -1 \\text{ or } x = 5 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ x = -\\frac{1}{2} \\text{ or } x = 4 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Rearrange to standard form: $$ 2x^2 - 9x - 5 = 0 $$ Factorize: $$ (2x + 1)(x - 5) = 0 $$ Therefore $$ x = -\\frac{1}{2} \\text{ or } x = 5 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "marks": 3,
+        "points": 30
+      }
+    },
+    {
+      "id": "b8d4e6c2-f5g7-8h9i-j0k1-l2m3n4o5p6q",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Solve for x: $$ x^2 - 5x > -4 $$",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ x < 1 \\text{ or } x > 4 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ x > 1 \\text{ or } x < 4 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ x < 0 \\text{ or } x > 5 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ x > 0 \\text{ or } x < 5 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Rearrange: $$ x^2 - 5x + 4 > 0 $$ Factorize: $$ (x-4)(x-1) > 0 $$ Therefore $$ x < 1 \\text{ or } x > 4 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "marks": 4,
+        "points": 40
+      }
+    },
+    {
+      "id": "c9e5f7d3-g6h8-i9j0-k1l2-m3n4o5p6q7r",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Solve for x: $$ x - 3x^{\\frac{1}{2}} = 4 $$",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ x = 16 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ x = 1 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ x = 9 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ x = 4 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Rearrange: $$ x - 4 = 3\\sqrt{x} $$ Square both sides: $$ x^2 - 17x + 16 = 0 $$ Factorize: $$ (x-16)(x-1) = 0 $$ Therefore $$ x = 16 $$ (x = 1 is rejected after verification)"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Algebra",
+        "marks": 6,
+        "points": 60
+      }
+    }
+  ]
+}
