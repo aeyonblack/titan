@@ -1,0 +1,120 @@
+{
+  "questions": [
+    {
+      "id": "f8a2e4d1-b6c9-4f3a-9d82-15e7c3a9b456",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "For the function $$ f(x)=\\frac{6}{x+2}-1 $$, what are the equations of the asymptotes?",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ x=-2, y=-1 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ x=2, y=1 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ x=-2, y=1 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ x=2, y=-1 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "For a rational function of this form:\n The vertical asymptote occurs when denominator equals zero: $$ x+2=0 $$ therefore $$ x=-2 $$\n The horizontal asymptote is found by taking the limit as x approaches infinity: $$ \\lim_{x \\to \\infty} \\frac{6}{x+2}-1 = 0-1 = -1 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Functions",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "c7b3a9e2-d5f8-4b2c-ae15-9f6d4b8c2e31",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "For the function $$ f(x)=\\frac{6}{x+2}-1 $$, calculate the y-intercept.",
+        "correctAnswer": 2
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "To find y-intercept, substitute x = 0:\n $$ y=\\frac{6}{0+2}-1 $$ $$ y=\\frac{6}{2}-1 $$ $$ y=3-1=2 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Functions",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "e5d1c8f3-a7b6-4e9c-bd93-2f8a5c7d1e42",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "For the function $$ f(x)=\\frac{6}{x+2}-1 $$, calculate the x-intercept.",
+        "correctAnswer": 4
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "To find x-intercept, let y = 0:\n $$ 0=\\frac{6}{x+2}-1 $$ $$ 1=\\frac{6}{x+2} $$ $$ x+2=6 $$ $$ x=4 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Functions",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "b4a9c7e6-f2d5-4a8b-9c31-7d6e5b8a2f14",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "For the function $$ f(x)=\\frac{6}{x+2}-1 $$, determine the equation of the line of symmetry that has a negative gradient. Give your answer in the form y = ...",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ y=-x-4 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ y=-x-3 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ y=-x-2 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ y=-x-1 $$"
+          }
+        ],
+        "correctAnswer": "2"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "The line of symmetry passes through (-2,-1) and has gradient -1.\nUsing point-slope form: $$ y-y_1=m(x-x_1) $$ $$ y-(-1)=-1(x-(-2)) $$ $$ y+1=-x-(-2) $$ $$ y=-x-3 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Functions",
+        "marks": 3,
+        "points": 30
+      }
+    }
+  ]
+}

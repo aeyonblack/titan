@@ -1,0 +1,62 @@
+{
+  "questions": [
+    {
+      "id": "7a1b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Sarah's investment earns interest at 11% p.a. compounded semi-annually. Mary's investment earns an effective interest of 11.42% p.a. Whose investment earns a higher rate of interest per annum?",
+        "options": [
+          {
+            "id": 1,
+            "text": "Sarah's investment"
+          },
+          {
+            "id": 2,
+            "text": "Mary's investment"
+          },
+          {
+            "id": 3,
+            "text": "Both earn the same rate"
+          },
+          {
+            "id": 4,
+            "text": "Cannot be determined"
+          }
+        ],
+        "correctAnswer": "2"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "For Sarah's investment:\n$$ 1 + i_{eff} = (1 + \\frac{0.11}{2})^2 $$\n$$ i_{eff} = (1 + \\frac{0.11}{2})^2 - 1 $$\n$$ i_{eff} = 11.30\\% $$\nSince Mary's effective rate is 11.42%, which is higher than Sarah's 11.30%, Mary has secured the better rate."
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Finance, Growth & Decay",
+        "marks": 3,
+        "points": 30
+      }
+    },
+    {
+      "id": "8b2c4d5e-6f7g-8h9i-0j1k-2l3m4n5o6p7q",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Buhle makes payments of R10 000 monthly into an account yielding 7.72% p.a. compounded monthly, starting on 1 November 2016 with a final payment on 1 April 2026. Calculate how much will be in the savings account immediately after the last deposit is made.",
+        "correctAnswer": 1674501.44
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Using the future value annuity formula:\n$$ FV = \\frac{10000[(1 + \\frac{0.0772}{12})^{114} - 1]}{\\frac{0.0772}{12}} $$\n$$ = R1674501.44 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Finance, Growth & Decay",
+        "marks": 4,
+        "points": 40
+      }
+    }
+  ]
+}

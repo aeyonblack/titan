@@ -1,0 +1,42 @@
+{
+  "questions": [
+    {
+      "id": "p9q8r7s6-t5u4-4v3w-2x1y-0z1a2b3c4d5e",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "For what values of k will the equation $$ \\frac{1}{2}x^2-2x+5=k $$ have real and unequal roots?",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ k < 3 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ k > 3 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ k = 3 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ k ≤ 3 $$"
+          }
+        ],
+        "correctAnswer": "2"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "The minimum point of the parabola is at (2,3). For the equation to have real and unequal roots, the line y = k must intersect the parabola at two points. This can only happen when k > 3."
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Functions",
+        "marks": 2,
+        "points": 20
+      }
+    }
+  ]
+}

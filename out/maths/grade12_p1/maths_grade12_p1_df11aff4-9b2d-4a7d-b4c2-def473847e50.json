@@ -1,0 +1,160 @@
+{
+  "questions": [
+    {
+      "id": "f8a23d1c-9b45-4e82-a1f2-d8e7c5f9b012",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Given the quadratic sequence: $$ 1, 7, 15, 25, x, ... $$ What is the value of x?",
+        "correctAnswer": 37
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Using second differences:\n$$ 1, 7, 15, 25, 37 $$\nFirst differences: $$ 6, 8, 10, 12 $$\nSecond differences: $$ 2, 2, 2 $$\nSince second differences are constant (2), this confirms it's quadratic.\nThe next term would be 25 + 12 = 37"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Number Patterns, Sequences & Series",
+        "marks": 1,
+        "points": 10
+      }
+    },
+    {
+      "id": "a7b12e3f-c890-4d56-b234-567d89e0f123",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "For the quadratic sequence $$ 1, 7, 15, 25, 37, ... $$ What is the expression for the nth term?",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ n^2 + 3n - 3 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ n^2 + 2n - 2 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ n^2 + 4n - 4 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ n^2 + 2n - 1 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Using the method of differences:\n$$ a = 1 $$ (coefficient of $n^2$)\n$$ b = 3 $$ (coefficient of n)\n$$ c = -3 $$ (constant term)\nTherefore, $$ T_n = n^2 + 3n - 3 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Number Patterns, Sequences & Series",
+        "marks": 4,
+        "points": 40
+      }
+    },
+    {
+      "id": "c9d34f5e-ab12-4567-89ef-012345678901",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "For the quadratic sequence where $$ W_n = 2n + 4 $$ represents the first differences, what is the value of the nth term when $$ W_n = 50 $$?",
+        "correctAnswer": 595
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "When $$ W_n = 50 $$\n$$ 2n + 4 = 50 $$\n$$ 2n = 46 $$\n$$ n = 23 $$\nSubstituting into $$ T_n = n^2 + 3n - 3 $$:\n$$ T_{23} = 23^2 + 3(23) - 3 = 595 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Number Patterns, Sequences & Series",
+        "marks": 5,
+        "points": 50
+      }
+    },
+    {
+      "id": "d2e45f6g-hi78-9012-34jk-lm5678901234",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "In the sequence $$ 0, -\\frac{1}{2}, 0, \\frac{1}{2}, 0, \\frac{3}{2}, 0, \\frac{5}{2}, 0, \\frac{7}{2}, 0, ... $$ What is the 191st term?",
+        "correctAnswer": 0
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "The pattern alternates between 0 and increasing fractions.\nOdd terms are always 0.\n191 is odd, therefore the 191st term is 0."
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Number Patterns, Sequences & Series",
+        "marks": 1,
+        "points": 10
+      }
+    },
+    {
+      "id": "e3f56g7h-i890-1234-5678-901234567890",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "For the sequence $$ 0, -\\frac{1}{2}, 0, \\frac{1}{2}, 0, \\frac{3}{2}, 0, \\frac{5}{2}, 0, \\frac{7}{2}, 0, ... $$ What is the sum of the first 500 terms?",
+        "correctAnswer": 31000
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "The non-zero terms form an arithmetic sequence with $$ a = -\\frac{1}{2} $$ and $$ d = 1 $$\nThere are 250 non-zero terms in first 500 terms.\n$$ S_{250} = \\frac{250}{2}[2(-\\frac{1}{2}) + (250-1)(1)] = 31000 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Number Patterns, Sequences & Series",
+        "marks": 4,
+        "points": 40
+      }
+    },
+    {
+      "id": "f4g56h7i-j890-1234-5678-901234567890",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "For the geometric series $$ 4(\\frac{1-k}{5})+8(\\frac{1-k}{5})^2+16(\\frac{1-k}{5})^3... $$ What are the values of k?",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ -\\frac{3}{2} < k < \\frac{7}{2} $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ -\\frac{7}{2} < k < \\frac{3}{2} $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ -\\frac{5}{2} < k < \\frac{5}{2} $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ -\\frac{1}{2} < k < \\frac{9}{2} $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "For geometric series to converge: $$ -1 < r < 1 $$\nWhere $$ r = 2(\\frac{1-k}{5}) $$\nSolving: $$ -1 < 2(\\frac{1-k}{5}) < 1 $$\nLeads to: $$ -\\frac{3}{2} < k < \\frac{7}{2} $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Number Patterns, Sequences & Series",
+        "marks": 4,
+        "points": 40
+      }
+    }
+  ]
+}

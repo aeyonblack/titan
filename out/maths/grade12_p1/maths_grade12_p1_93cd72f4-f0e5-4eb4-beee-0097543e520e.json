@@ -1,0 +1,100 @@
+{
+  "questions": [
+    {
+      "id": "f8a23c1d-9e45-4b12-a8f9-1234567890ab",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Given $$ p(x)=\\log_3 x $$, write down the equation of $$ p^{-1} $$, the inverse of p, in the form $$ y = ... $$",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ y = 3^x $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ y = \\log_x 3 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ y = x^3 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ y = \\frac{\\log x}{\\log 3} $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "To find the inverse function:\n1. Replace $$ p(x) $$ with $$ y $$\n2. Write $$ y = \\log_3 x $$\n3. Swap $$ x $$ and $$ y $$: $$ x = \\log_3 y $$\n4. Solve for $$ y $$: $$ y = 3^x $$\nTherefore, $$ p^{-1}(x) = 3^x $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Functions",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "a7b12c3d-4e56-7f89-0123-456789abcdef",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Given $$ p(x)=\\log_3 x $$, if $$ p(x) \\leq 2 $$, determine the maximum value of $$ x $$.",
+        "correctAnswer": 9
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Given $$ \\log_3 x \\leq 2 $$\nTo solve, we use the fact that if $$ \\log_a x = n $$, then $$ x = a^n $$\nTherefore: $$ x \\leq 3^2 = 9 $$\nSince $$ x $$ must be positive for logarithms: $$ 0 < x \\leq 9 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Functions",
+        "marks": 3,
+        "points": 30
+      }
+    },
+    {
+      "id": "c4d56e7f-8901-2345-6789-abcdef012345",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Given that $$ p(x)=\\log_3 x $$ and $$ h(x)=p(-x) $$, what is the x-intercept of $$ h $$?",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ -1 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ 1 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ 0 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ \\frac{1}{3} $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "For $$ h(x)=p(-x)=\\log_3(-x) $$\nAt the x-intercept, $$ h(x)=0 $$\nTherefore: $$ \\log_3(-x)=0 $$\nThis means: $$ -x=1 $$\nSolving for x: $$ x=-1 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Functions",
+        "marks": 2,
+        "points": 20
+      }
+    }
+  ]
+}

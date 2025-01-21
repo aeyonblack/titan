@@ -1,0 +1,44 @@
+{
+  "questions": [
+    {
+      "id": "f8a2e4d1-b6c3-4f9d-9e8a-7c2d5b3f9a0e",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "In a geometric sequence where the first three terms are 16, 8, and 4, determine the smallest value of n for which the sum of the first n terms is greater than 31.",
+        "correctAnswer": 6
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Using the sum of geometric series formula: $$ S_n = \frac{a(1-r^n)}{1-r} $$ where $$ a=16 $$ and $$ r=\frac{1}{2} $$\n\nSubstituting: $$ \frac{16(1-(\frac{1}{2})^n)}{1-\frac{1}{2}} > 31 $$\nSimplifying: $$ (1-(\frac{1}{2})^n) > \frac{31}{32} $$\n$$ -(\frac{1}{2})^n > -\frac{1}{32} $$\n$$ n > 5 $$\nTherefore, the smallest value of n is 6."
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Number Patterns, Sequences & Series",
+        "marks": 3,
+        "points": 30
+      }
+    },
+    {
+      "id": "c7b1d3a2-e5f4-4c8d-8b7a-6d2e5f4c3b1a",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "For a geometric sequence with first three terms 16, 8, and 4, calculate the sum to infinity of this sequence.",
+        "correctAnswer": 32
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "For sum to infinity of a geometric sequence: $$ S_∞ = \frac{a}{1-r} $$ where $$ a=16 $$ and $$ r=\frac{1}{2} $$\n\nSubstituting: $$ S_∞ = \frac{16}{1-\frac{1}{2}} = \frac{16}{\frac{1}{2}} = 32 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Number Patterns, Sequences & Series",
+        "marks": 2,
+        "points": 20
+      }
+    }
+  ]
+}

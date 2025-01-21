@@ -1,0 +1,122 @@
+{
+  "questions": [
+    {
+      "id": "f8d2e4a1-b6c3-4f5d-9e8a-7c31d9b0f2c1",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Given that events A and B are independent, with P(B only) = 0.3, P(A and B) = 0.2, P(A only) = x, and P(not A or B) = y. Find the values of x and y.",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ x = 0.2, y = 0.3 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ x = 0.3, y = 0.2 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ x = 0.4, y = 0.1 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ x = 0.1, y = 0.4 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "For independent events: $$ P(A) × P(B) = P(A and B) $$ \nSolving: $$ (x + 0.2) × 0.5 = 0.2 $$ \n$$ x + 0.2 = 0.4 $$ \n$$ x = 0.2 $$ \nUsing sum of probabilities: $$ 0.2 + 0.2 + 0.3 + y = 1 $$ \n$$ y = 0.3 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Probability",
+        "marks": 4,
+        "points": 40
+      }
+    },
+    {
+      "id": "a7b9c5d3-e2f1-4g6h-8i9j-k0l1m2n3o4p5",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Six players of a volleyball team stand at random positions in a row before the game begins. X and Y are two players in this team. What is the probability (as a decimal) that X and Y will NOT stand next to each other?",
+        "correctAnswer": 0.667
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Calculate probability using: $$ P(X and Y not together) = 1 - P(X and Y together) $$ \nWhere: $$ P(X and Y together) = \\frac{2!5!}{6!} = \\frac{1}{3} $$ \nTherefore: $$ P(X and Y not together) = 1 - \\frac{1}{3} = \\frac{2}{3} ≈ 0.667 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Probability",
+        "marks": 3,
+        "points": 30
+      }
+    },
+    {
+      "id": "c1d2e3f4-g5h6-i7j8-k9l0-m1n2o3p4q5r6",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "How many 4-digit numbers can be formed from 10 digits (0 to 9) if repetition of digits is allowed?",
+        "correctAnswer": 9000
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "First digit can't be 0 (9 choices), other digits can be any (10 choices each): $$ 9 × 10 × 10 × 10 = 9000 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Probability",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "d4e5f6g7-h8i9-j0k1-l2m3-n4o5p6q7r8s9",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "How many 4-digit numbers can be formed from 10 digits (0 to 9) if repetition of digits is NOT allowed?",
+        "correctAnswer": 4536
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "First digit can't be 0 (9 choices), second digit has 9 choices, third has 8, fourth has 7: $$ 9 × 9 × 8 × 7 = 4536 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Probability",
+        "marks": 3,
+        "points": 30
+      }
+    },
+    {
+      "id": "e7f8g9h0-i1j2-k3l4-m5n6-o7p8q9r0s1t2",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "How many 4-digit numbers can be formed from 10 digits (0 to 9) if the last digit must be 0 and repetition of digits is allowed?",
+        "correctAnswer": 4536
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "First digit can't be 0 (9 choices), second has 8 choices, third has 7 choices, last digit must be 0 (1 choice): $$ 9 × 8 × 7 × 1 = 4536 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Probability",
+        "marks": 2,
+        "points": 20
+      }
+    }
+  ]
+}
