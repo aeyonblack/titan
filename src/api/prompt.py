@@ -21,14 +21,14 @@ For a quadratic equation in the form: $$ ax^2 + bx + c = 0 $$
       And indeed: $$ 4 \\times 1 = 4 $$
 """
 
-QUESTION_PAPER = "../data/chunk/questions/question_1.tex"
-MARKING_GUIDE_PATH = "../data/chunk/marking_guide/question_1.tex"
+QUESTION_PAPER = "/home/tmasvita/developer/titan/data/chunk/marking_guide/question_11.tex"
+MARKING_GUIDE_PATH = "/home/tmasvita/developer/titan/data/chunk/questions/question_11.tex"
 
 # init reader
 reader = TexFileReader(QUESTION_PAPER, MARKING_GUIDE_PATH)
 
 if (not reader.validate_files_exist()):
-    raise FileNotFoundError("One or more file were not found")
+    raise FileNotFoundError("One or more files were not found")
 
 # question and memo content from latex files
 question, memo = reader.read_files_tuple()

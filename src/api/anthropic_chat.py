@@ -5,6 +5,8 @@ from utils.json_parser import parse_message_json
 
 client = anthropic.Anthropic()
 
+OUTPUT_PATH = "/home/tmasvita/developer/titan/out/maths/grade12_p1"
+
 message = client.messages.create(
     model="claude-3-5-sonnet-20241022",
     max_tokens=8192,
@@ -24,7 +26,7 @@ message = client.messages.create(
 )
 
 try:
-    parsed_data = parse_message_json(message.content[0].text, "../out/maths/grade12_p1")
+    parsed_data = parse_message_json(message.content[0].text, OUTPUT_PATH)
     print(f"Successfully saved JSON to questions.json")
 except (ValueError, json.JSONDecodeError) as e:
     print(f"Error: {str(e)}")
