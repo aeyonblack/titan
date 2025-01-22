@@ -1,0 +1,84 @@
+{
+  "id": "8f7d9e6b-4c2a-4e1f-9d8c-1a2b3c4d5e6f",
+  "schemaVersion": 1.0,
+  "type": "multi-question",
+  "title": "Trigonometry Problems",
+  "subQuestions": [
+    {
+      "id": "a1b2c3d4-5e6f-7g8h-9i0j-k1l2m3n4o5p6",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Determine the general solution of: $$ 1+4\\sin^2 x-5\\sin x+\\cos 2x=0 $$",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ x = 30° + k\\cdot360° \\text{ or } x = 150° + k\\cdot360°, k \\in Z $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ x = 45° + k\\cdot360° \\text{ or } x = 135° + k\\cdot360°, k \\in Z $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ x = 60° + k\\cdot360° \\text{ or } x = 120° + k\\cdot360°, k \\in Z $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ x = 0° + k\\cdot360° \\text{ or } x = 180° + k\\cdot360°, k \\in Z $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Replace $$ \\cos 2x $$ with $$ 1-2\\sin^2 x $$. Simplify to $$ 2\\sin^2 x-5\\sin x+2=0 $$. Factor to get $$ (2\\sin x-1)(\\sin x-2)=0 $$. Solve: $$ \\sin x=\\frac{1}{2} $$ or $$ \\sin x=2 $$ (no solution). Therefore $$ x = 30° + k\\cdot360° $$ or $$ x = 150° + k\\cdot360°, k \\in Z $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Trigonometry",
+        "marks": 7,
+        "points": 70
+      }
+    },
+    {
+      "id": "b2c3d4e5-6f7g-8h9i-0j1k-l2m3n4o5p6q7",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Simplify $$ \\frac{\\sin(450°-x)\\tan(x-180°)\\sin 23°\\cos 23°}{\\cos 44°\\sin(-x)} $$",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ -\\frac{1}{2} $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ \\frac{1}{2} $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ -1 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ 1 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Simplify: $$ \\sin(450°-x) = \\cos x $$, $$ \\tan(x-180°) = \\tan x $$, $$ \\sin(-x) = -\\sin x $$. Note that $$ \\tan x = \\frac{\\sin x}{\\cos x} $$ and $$ \\sin 46° = 2\\sin 23°\\cos 23° $$. After substitution and cancellation, we get $$ -\\frac{1}{2} $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Trigonometry",
+        "marks": 6,
+        "points": 60
+      }
+    }
+  ]
+}

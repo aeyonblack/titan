@@ -9,7 +9,7 @@ class DocumentType(Enum):
     MARKING_GUIDE = "marking_guide"
 
 class LatexChunker:
-    def __init__(self, output_dir: str = "../data/chunk"):
+    def __init__(self, output_dir: str = "/home/tmasvita/developer/titan/data/chunk"):
         self.output_dir = Path(output_dir)
         self.question_pattern = re.compile(r'\\section\*\{QUESTION\s+(\d+)\}(.*?)(?=\\section\*\{QUESTION\s+\d+\}|\\end\{document\})', re.DOTALL)
 
@@ -54,8 +54,8 @@ def main():
     chunker = LatexChunker()
 
     test_files = [
-        "../data/latex/question/2025_01_18_ec019c9316885985d58dg.tex",
-        "../data/latex/memo/2025_01_18_816cb713be420512aad0g.tex"
+        "/home/tmasvita/developer/titan/src/utils/output/2025_01_22_7a8f450022a30ae31847g_latex/2025_01_22_7a8f450022a30ae31847g/2025_01_22_7a8f450022a30ae31847g.tex",
+        "/home/tmasvita/developer/titan/src/utils/output/2025_01_22_f80b70e9ccec015062a7g_latex/2025_01_22_f80b70e9ccec015062a7g/2025_01_22_f80b70e9ccec015062a7g.tex"
     ]
 
     for file in  test_files: 

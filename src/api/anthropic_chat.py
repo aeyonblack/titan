@@ -6,7 +6,7 @@ from utils.json_parser import parse_message_json
 client = anthropic.Anthropic()
 
 # output path for all processed questions
-OUTPUT_PATH = "/home/tmasvita/developer/titan/out/maths/grade12_p1"
+OUTPUT_PATH = "/home/tmasvita/developer/titan/out/maths/grade12_p2"
 
 message = client.messages.create(
     model="claude-3-5-sonnet-20241022",
@@ -19,7 +19,7 @@ message = client.messages.create(
             "content": [
                 {
                     "type": "text",
-                    "text": user_prompt
+                    "text": multi_question_prompt
                 }
             ]
         }

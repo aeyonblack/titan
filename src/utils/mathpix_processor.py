@@ -310,7 +310,7 @@ def main():
             # Convert PDF with increased timeout
             result_path = converter.convert_pdf(
                 pdf_path=file_path,
-                output_dir="output",
+                output_dir="/home/tmasvita/developer/titan/data/output",
                 timeout=600  # Increased timeout for larger files
             )
             logger.info(f"PDF conversion completed. Result saved to: {result_path}")

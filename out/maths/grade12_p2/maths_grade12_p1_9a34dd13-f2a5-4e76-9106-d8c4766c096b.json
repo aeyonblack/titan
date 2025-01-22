@@ -1,0 +1,145 @@
+{
+  "id": "8f7d9e6a-1c2b-4d3f-9e8a-5b6c4d3f2a1b",
+  "schemaVersion": 1.0,
+  "type": "multi-question",
+  "title": "Statistical Analysis of Hockey Squad Weights",
+  "sharedStatement": "The weights (in kilogram) of the 20 boys in the hockey squad of School A are given below:\n\n$$ \\begin{array}{cccccccccc} 69 & 59 & 59 & 66 & 64 & 58 & 63 & 58 & 62 & 61 \\\\ 57 & 53 & 60 & 51 & 60 & 48 & 47 & 60 & 40 & 60 \\end{array} $$",
+  "subQuestions": [
+    {
+      "id": "a1b2c3d4-e5f6-4g7h-8i9j-0k1l2m3n4o5p",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Determine the mean and variance for the weights of the School A squad.",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ \\text{mean} = 57.75, \\text{variance} = 45.39 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ \\text{mean} = 57.75, \\text{variance} = 42.39 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ \\text{mean} = 58.75, \\text{variance} = 45.39 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ \\text{mean} = 58.75, \\text{variance} = 42.39 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Calculate mean: $$ \\bar{x} = \\frac{\\sum x}{n} = \\frac{1155}{20} = 57.75 $$ Then calculate variance: $$ \\sigma^2 = (6.737...)^2 = 45.39 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 3,
+        "points": 30
+      }
+    },
+    {
+      "id": "b2c3d4e5-f6g7-8h9i-0j1k-2l3m4n5o6p7",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Given that $$ \\sum_{n=1}^{22} x_{n}=1320 $$ and $$ \\sum_{n=1}^{22}(x_{n}-60)^2=1012 $$, how many boys are in the School B squad?",
+        "correctAnswer": 22
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "The number of boys is directly given in the summation notation as 22."
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 1,
+        "points": 10
+      }
+    },
+    {
+      "id": "c3d4e5f6-g7h8-9i0j-1k2l-3m4n5o6p7q8",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Determine the mean weight for the School B squad.",
+        "correctAnswer": 60
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Mean calculation: $$ \\bar{x} = \\frac{\\sum x}{n} = \\frac{1320}{22} = 60 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "d4e5f6g7-h8i9-0j1k-2l3m-4n5o6p7q8r9",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Determine the standard deviation for the School B squad.",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ 6.782 $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ 6.678 $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ 6.892 $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ 6.573 $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Standard deviation calculation: $$ \\sigma = \\sqrt{\\frac{1012}{22}} = 6.782 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "e5f6g7h8-i9j0-1k2l-3m4n-5o6p7q8r9s0",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "If five boys of equal weight are added to the squad of School A so that the means of both schools are the same, what must be the weight of each boy?",
+        "correctAnswer": 69
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Set up equation: $$ \\frac{1155 + 5x}{25} = 60 $$ Solve: $$ 1155 + 5x = 1500 $$ $$ 5x = 345 $$ $$ x = 69 $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 2,
+        "points": 20
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "8f3a9d2e-6c41-4b8a-9f15-7d2e90c3f4d2",
+  "schemaVersion": 1.0,
+  "type": "multi-question",
+  "title": "Circle Geometry Problem",
+  "sharedStatement": "In the diagram below, O is the centre of the circle which passes through P, T, R and S. PTRS is a cyclic quadrilateral and ST is drawn. $$ \\hat{S}_{2}=x $$.",
+  "assets": [
+    {
+      "id": "2025_01_22_d51583c07a452780a218g-09",
+      "type": "image",
+      "description": "Circle geometry diagram showing points P, T, R, S, and O"
+    }
+  ],
+  "subQuestions": [
+    {
+      "id": "a1b2c3d4-e5f6-4g7h-8i9j-k0l1m2n3o4p5",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Express $$ \\hat{O}_{1} $$ in terms of x.",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ 180° - 2x $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ 180° - x $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ 90° - 2x $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ 360° - 2x $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Since OS = OT (radii), $$ \\hat{T}_{2} = x $$. In triangle OST, sum of angles = 180°, therefore $$ \\hat{O}_{1} = 180° - 2x $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Euclidean Geometry and Measurement",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "b2c3d4e5-f6g7-5h6i-9j0k-l1m2n3o4p5q6",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Express $$ \\hat{P} $$ in terms of x.",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ 90° - x $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ 90° + x $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ 180° - x $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ 45° - x $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Angle at centre = 2 × angle at circumference, therefore $$ \\hat{P} = \\frac{\\hat{O}_{1}}{2} = \\frac{180° - 2x}{2} = 90° - x $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Euclidean Geometry and Measurement",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "c3d4e5f6-g7h8-6i7j-0k1l-m2n3o4p5q6r7",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Express $$ \\hat{R} $$ in terms of x.",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ 180° - 2x $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ 180° - x $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ 90° - x $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ 90° + x $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Since SOTR is a parallelogram, opposite angles are equal. Therefore $$ \\hat{O}_{1} = \\hat{R} = 180° - 2x $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Euclidean Geometry and Measurement",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "d4e5f6g7-h8i9-7j8k-1l2m-n3o4p5q6r7s8",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Calculate the value of x if SOTR is a parallelogram.",
+        "correctAnswer": 30
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "In a parallelogram, opposite angles are equal. Therefore $$ 180° - 2x = 90° + x $$. Solving: $$ 3x = 90° $$, thus $$ x = 30° $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Euclidean Geometry and Measurement",
+        "marks": 3,
+        "points": 30
+      }
+    }
+  ]
+}

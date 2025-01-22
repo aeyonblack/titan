@@ -21,8 +21,8 @@ For a quadratic equation in the form: $$ ax^2 + bx + c = 0 $$
       And indeed: $$ 4 \\times 1 = 4 $$
 """
 
-QUESTION_PAPER = "/home/tmasvita/developer/titan/data/chunk/marking_guide/question_11.tex"
-MARKING_GUIDE_PATH = "/home/tmasvita/developer/titan/data/chunk/questions/question_11.tex"
+QUESTION_PAPER = "/home/tmasvita/developer/titan/src/data/chunk/questions/question_11.tex"
+MARKING_GUIDE_PATH = "/home/tmasvita/developer/titan/src/data/chunk/marking_guide/question_11.tex"
 
 # init reader
 reader = TexFileReader(QUESTION_PAPER, MARKING_GUIDE_PATH)
@@ -102,7 +102,7 @@ user_prompt = f"""
      - **points**:
        - Multiply `marks` by 10. (e.g., if `marks` is 2, then `points` = 20.)
      - **image**:
-       - Skip questions that reference an image or figure
+       - Unique id of image if a question references an image
 </INSTRUCTIONS>
 
 <CONTENT_PRESENTATION>
@@ -177,6 +177,8 @@ multi_question_prompt = f"""
 - Analyze the provided data
 - Build a multi-question object that holds multiple related questions
   that share a problem statement, and possibly other assets such as images of graphs and diagrams
+- Top level shared problem statements that have data such as tables of statistics should be 
+  converted to the right latex and be included in the question.
 - For each question:
   - If the marking guide's answer is a single 
     numeric value (e.g., 20.22, 4, 78.394, 1, 100), present that numeric value as is.
@@ -234,8 +236,13 @@ multi_question_prompt = f"""
      - **points**:
        - Multiply `marks` by 10. (e.g., if `marks` is 2, then `points` = 20.)
      - **image**:
-       - Skip questions that reference an image or figure
+       - Use exact image id referenced in the latex data, without the extension, should be put in the assets property as below
 </INSTRUCTIONS>
+
+<QUESTION_SELECTION_INSTRUCTIONS>
+- Skip any question that requires the user to draw anything
+- Skip any question that requires the user to prove anything
+</QUESTION_SELECTION_INSTRUCTIONS>
 
 Strictly use this format, convert the latex from question data to 
 be as close to this format as possible, for equations use only '$$ equation $$', example: ' $$ sin(\theta) $$'
@@ -248,22 +255,21 @@ Return json between the <json></json> xml tags for clear separation.
 The json should be in the form provided below
 <EXAMPLE_RESPONSE>
 {{
-  "id": "some-unique-identifier",
+  "id": "randomly generated uuid",
   "schemaVersion": 1.0,
   "type": "multi-question",
   "title": "string (optional)",
   "sharedStatement": "string (could also be rich text or LaTeX)",
   "assets": [
     {{
-      "id": "asset-id-123",
-      "type": "image | table | video | audio | diagram",
-      "uri": "https://your-cdn.com/path-to-image.png",
-      "description": "Used for referencing in the statement"
+      "id": "2025_01_22_d51583c07a452780a218g-05", // Use the exact image id referenced in the latex document
+      "type": "image",
+      "description": "Image of a diagram"
     }}
   ],
   "subQuestions": [
     {{
-      "id": "b2c3d4e5-f6g7-4h8i-9j0k-l1m2n3o4p5q6",
+      "id": "randomly generated uuid",
       "schemaVersion": 1.0,
       "questionData": {{
         "type": "multiple-choice",

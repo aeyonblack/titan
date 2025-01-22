@@ -1,0 +1,125 @@
+{
+  "id": "stats-language-correlation-001",
+  "schemaVersion": 1.0,
+  "type": "multi-question",
+  "title": "Language Marks Correlation Analysis",
+  "sharedStatement": "The data in the table below represents the marks obtained by 10 Grade 12 learners for English Home Language (HL) and Afrikaans First Additional Language (FAL).$$ English HL: 42, 54, 85, 32, 63, 71, 92, 62, 58, 66 \\ Afrikaans FAL: 50, 58, 80, 45, 60, 65, 98, 75, 71, 58 $$",
+  "subQuestions": [
+    {
+      "id": "v2cevue5-f6g7-1234-9j0k-l1m2n3o4p5q6",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Calculate the equation of the least squares regression line for this data.",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ y = 18.04 + 0.77x $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ y = 17.95 + 0.78x $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ y = 18.04 + 0.75x $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ y = 17.85 + 0.77x $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Using least squares regression: $$ a = 18.04 $$ and $$ b = 0.77 $$ Therefore the equation is $$ y = 18.04 + 0.77x $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 3,
+        "points": 30
+      }
+    },
+    {
+      "id": "c3d4e5f6-g7h8-5i9j-0k1l-m2n3o4p5q6r7",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Calculate the correlation coefficient (rounded to 2 decimal places).",
+        "correctAnswer": 0.88
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Using the correlation coefficient formula: $$ r = 0.88 $$ This indicates a strong positive correlation between English HL and Afrikaans FAL marks."
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 2,
+        "points": 20
+      }
+    },
+    {
+      "id": "d4e5f6g7-h8i9-6j0k-1l2m-n3o4p5q6r7s8",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "Describe the correlation between English Home Language and Afrikaans First Additional Language.",
+        "options": [
+          {
+            "id": 1,
+            "text": "Strong positive correlation"
+          },
+          {
+            "id": 2,
+            "text": "Weak positive correlation"
+          },
+          {
+            "id": 3,
+            "text": "Strong negative correlation"
+          },
+          {
+            "id": 4,
+            "text": "No correlation"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "With a correlation coefficient of 0.88, this indicates a strong positive correlation, meaning if a learner got high marks in English, they would achieve similar marks in Afrikaans."
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 1,
+        "points": 10
+      }
+    },
+    {
+      "id": "e5f6g7h8-i9j0-7k1l-2m3n-o4p5q6r7s8t9",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "numeric",
+        "question": "Predict the final English Home Language mark for the learner who obtained 74 marks in Afrikaans First Additional Language.",
+        "correctAnswer": 74
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Using the regression equation: $$ y = 18.04 + 0.77(74) = 74 $$ The predicted English HL mark is 74%."
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Statistics",
+        "marks": 1,
+        "points": 10
+      }
+    }
+  ]
+}
