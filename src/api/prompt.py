@@ -171,3 +171,148 @@ Ensure every single one of these questions are parsed, use chain of thought.
 {memo}
 </MARKING_GUIDE>
 """
+
+multi_question_prompt = f"""
+<INSTRUCTIONS>
+- Analyze the provided data
+- Build a multi-question object that holds multiple related questions
+  that share a problem statement, and possibly other assets such as images of graphs and diagrams
+- For each question:
+  - If the marking guide's answer is a single 
+    numeric value (e.g., 20.22, 4, 78.394, 1, 100), present that numeric value as is.
+    but if an answer looks like, `x = 3 or x = -1`, especially for roots of equations
+    when solving for x where x has 2 or more correct answers, turn the question to multiple-choice
+  - If the marking guide's answer is not a single numeric 
+    value (e.g., x = 3, y = 2, x + 3, x^2 - 4x + 2), convert 
+    this question into multiple choice. Generate three 
+    plausible incorrect options, add the correct 
+    marking-guide answer as the fourth option
+- For every question object you create, ensure the following structure and handle each field as stated:
+  1. **id**: 
+     - Generate a random GUID for each question.
+  2. **schemaVersion**:
+     - Always set this to `1.0`.
+  3. **questionData**:
+     - **type**: 
+       - Must be either `"multiple-choice"` or `"numeric"`. 
+     - **question**: 
+       - Insert the question in LaTeX form (matching the format required by the example). 
+       - Ensure LaTeX symbols and formatting are consistent and accurate.
+     - **options**: 
+       - Include four options if it is a multiple-choice question. 
+       - Each option should have an `id` (1 through 4) and `text` in LaTeX form if it contains any mathematical expressions. 
+       - If the question is numeric, this field is not needed.
+     - **correctAnswer**: 
+       - If multiple choice, this should be the `id` (a string of the digit) corresponding to the correct option. 
+       - If numeric, this should be the numeric answer directly (matching the marking guide answer, or rounded to three significant digits if necessary).
+  4. **solution**:
+     - **format**:
+       - Set to `"latex"`.
+     - **explanation**:
+       - Use the marking guide’s explanation as a base and slightly enhance it with additional clarifying words.
+       - Use the following delimeters for equations $$ $$
+       - Keep explanations short and easy to understand.
+  5. **metadata**:
+     - **grade**:
+       - Extract the grade from the question paper’s LaTeX and label it as `"Grade X"` (e.g., `"Grade 10"`).
+     - **subject**:
+       - Always set to `"Mathematics"`.
+     - **topic**:
+       - Choose the relevant topic from: 
+         1. Functions
+         2. Number Patterns, Sequences & Series
+         3. Finance, Growth & Decay
+         4. Algebra
+         5. Differential Calculus
+         6. Probability
+         7. Euclidean Geometry and Measurement
+         8. Analytical Geometry
+         9. Trigonometry
+         10. Statistics
+     - **marks**:
+       - Derive from the marking guide.
+     - **points**:
+       - Multiply `marks` by 10. (e.g., if `marks` is 2, then `points` = 20.)
+     - **image**:
+       - Skip questions that reference an image or figure
+</INSTRUCTIONS>
+
+Strictly use this format, convert the latex from question data to 
+be as close to this format as possible, for equations use only '$$ equation $$', example: ' $$ sin(\theta) $$'
+keep it simple
+<LATEX_FORMAT_EXAMPLE>
+{sample_latex}
+</LATEX_FORMAT_EXAMPLE>
+
+Return json between the <json></json> xml tags for clear separation.
+The json should be in the form provided below
+<EXAMPLE_RESPONSE>
+{{
+  "id": "some-unique-identifier",
+  "schemaVersion": 1.0,
+  "type": "multi-question",
+  "title": "string (optional)",
+  "sharedStatement": "string (could also be rich text or LaTeX)",
+  "assets": [
+    {{
+      "id": "asset-id-123",
+      "type": "image | table | video | audio | diagram",
+      "uri": "https://your-cdn.com/path-to-image.png",
+      "description": "Used for referencing in the statement"
+    }}
+  ],
+  "subQuestions": [
+    {{
+      "id": "b2c3d4e5-f6g7-4h8i-9j0k-l1m2n3o4p5q6",
+      "schemaVersion": 1.0,
+      "questionData": {{
+        "type": "multiple-choice",
+        "question": "For the function $$ f(x)=x^3-9x^2+24x-16 $$, calculate the coordinates of point B (local maximum).",
+        "options": [
+          {{
+            "id": 1,
+            "text": "$$ (2;4) $$"
+          }},
+          {{
+            "id": 2,
+            "text": "$$ (3;5) $$"
+          }},
+          {{
+            "id": 3,
+            "text": "$$ (2;3) $$"
+          }},
+          {{
+            "id": 4,
+            "text": "$$ (3;4) $$"
+          }}
+        ],
+        "correctAnswer": "1"
+      }},
+      "solution": {{
+        "format": "latex",
+        "explanation": "Take derivative: $$ \\frac{{dy}}{{dx}}=3x^2-18x+24=0 $$. Factoring: $$ (x-2)(x-4)=0 $$. Therefore $$ x=2 $$ or $$ x=4 $$. Substitute $$ x=2 $$ into original function to get $$ y=4 $$. Thus point B is $$ (2;4) $$"
+      }},
+      "metadata": {{
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Differential Calculus",
+        "marks": 4,
+        "points": 40
+      }}
+    }}
+  ]
+}}
+</EXAMPLE_RESPONSE>
+
+Analyze the following latex data for the question paper and marking guide 
+to convert questions to a format suitable for my eLearning platform.
+
+Ensure every single one of these questions are parsed, use chain of thought.
+<QUESTION>
+{question}
+</QUESTION>
+
+<MARKING_GUIDE>
+{memo}
+</MARKING_GUIDE>
+"""

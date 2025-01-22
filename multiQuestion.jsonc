@@ -1,0 +1,56 @@
+{
+  "id": "some-unique-identifier",
+  "schemaVersion": 1.0,
+  "type": "multi-question",
+  "title": "string (optional)",
+  "sharedStatement": "string (could also be rich text or LaTeX)",
+  "assets": [
+    {
+      "id": "asset-id-123",
+      "type": "image | table | video | audio | diagram |",
+      "uri": "https://your-cdn.com/path-to-image.png",
+      "description": "Used for referencing in the statement"
+    }
+  ],
+  "subQuestions": [
+    // Reuse the single-question schema
+    {
+      "id": "b2c3d4e5-f6g7-4h8i-9j0k-l1m2n3o4p5q6",
+      "schemaVersion": 1.0,
+      "questionData": {
+        "type": "multiple-choice",
+        "question": "For the function $$ f(x)=x^3-9x^2+24x-16 $$, calculate the coordinates of point B (local maximum).",
+        "options": [
+          {
+            "id": 1,
+            "text": "$$ (2;4) $$"
+          },
+          {
+            "id": 2,
+            "text": "$$ (3;5) $$"
+          },
+          {
+            "id": 3,
+            "text": "$$ (2;3) $$"
+          },
+          {
+            "id": 4,
+            "text": "$$ (3;4) $$"
+          }
+        ],
+        "correctAnswer": "1"
+      },
+      "solution": {
+        "format": "latex",
+        "explanation": "Take derivative: $$ \\frac{dy}{dx}=3x^2-18x+24=0 $$. Factoring: $$ (x-2)(x-4)=0 $$. Therefore $$ x=2 $$ or $$ x=4 $$. Substitute $$ x=2 $$ into original function to get $$ y=4 $$. Thus point B is $$ (2;4) $$"
+      },
+      "metadata": {
+        "grade": "Grade 12",
+        "subject": "Mathematics",
+        "topic": "Differential Calculus",
+        "marks": 4,
+        "points": 40
+      }
+    }
+  ]
+}

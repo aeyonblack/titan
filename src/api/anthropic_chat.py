@@ -5,6 +5,7 @@ from utils.json_parser import parse_message_json
 
 client = anthropic.Anthropic()
 
+# output path for all processed questions
 OUTPUT_PATH = "/home/tmasvita/developer/titan/out/maths/grade12_p1"
 
 message = client.messages.create(
