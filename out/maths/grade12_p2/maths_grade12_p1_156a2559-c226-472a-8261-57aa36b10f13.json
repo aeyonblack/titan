@@ -11,12 +11,17 @@
       "description": "Circle with points M, Q, N, and P marked"
     }
   ],
+  "metadata": {
+    "grade": "Grade 12",
+    "subject": "Mathematics",
+    "topic": "Euclidean Geometry and Measurement"
+  },
   "subQuestions": [
     {
       "id": "a1b2c3d4-e5f6-4g7h-8i9j-0k1l2m3n4o5p",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Determine the equation of the circle.",
         "options": [
           {
@@ -43,9 +48,6 @@
         "explanation": "Using the distance formula to find radius: $$ r^2 = (3+1)^2 + (1-4)^2 = 16 + 9 = 25 $$. Therefore $$ r = 5 $$. The general equation is $$ (x-a)^2 + (y-b)^2 = r^2 $$. Substituting center $$ (-1;4) $$ and $$ r = 5 $$ gives $$ (x+1)^2 + (y-4)^2 = 25 $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Analytical Geometry",
         "marks": 4,
         "points": 40
       }
@@ -54,7 +56,7 @@
       "id": "b2c3d4e5-f6g7-5h6i-9j0k-1l2m3n4o5p6q",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Why is $$ N\\widehat{Q}M = 90° ?$$",
         "options": [
           {
@@ -81,9 +83,6 @@
         "explanation": "The angle $$ NQM = 90° $$ because it is an angle subtended by a diameter of the circle."
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Euclidean Geometry and Measurement",
         "marks": 1,
         "points": 10
       }
@@ -92,7 +91,7 @@
       "id": "c3d4e5f6-g7h8-6i7j-0k1l-2m3n4o5p6q7r",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Calculate the gradient of MN.",
         "options": [
           {
@@ -119,9 +118,6 @@
         "explanation": "Using the gradient formula: $$ m_{MN} = \\frac{y_2-y_1}{x_2-x_1} = \\frac{7-1}{-5-3} = \\frac{6}{-8} = -\\frac{3}{4} $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Analytical Geometry",
         "marks": 2,
         "points": 20
       }
@@ -130,7 +126,7 @@
       "id": "d4e5f6g7-h8i9-7j8k-1l2m-3n4o5p6q7r8s",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "Calculate the size of $$ \\alpha $$ in degrees.",
         "correctAnswer": 45
       },
@@ -139,9 +135,6 @@
         "explanation": "Using gradients: $$ m_{MN} = -\\frac{3}{4} $$, so $$ \\theta = 143.13° $$. $$ m_{QM} = \\frac{1}{7} $$, so $$ \\beta = 8.13° $$. Therefore $$ \\alpha = 143.13° - 98.13° = 45° $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Analytical Geometry",
         "marks": 5,
         "points": 50
       }
@@ -150,7 +143,7 @@
       "id": "e5f6g7h8-i9j0-8k9l-2m3n-4o5p6q7r8s9t",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Determine the equation of a tangent to the circle at M.",
         "options": [
           {
@@ -177,9 +170,6 @@
         "explanation": "Find $$ m_{MP} = -\\frac{3}{4} $$. The tangent gradient is perpendicular, so $$ m_{tan} = \\frac{4}{3} $$. Using point-slope form: $$ y - 1 = \\frac{4}{3}(x-3) $$. Simplify to get $$ y = \\frac{4}{3}x - 3 $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Analytical Geometry",
         "marks": 5,
         "points": 50
       }

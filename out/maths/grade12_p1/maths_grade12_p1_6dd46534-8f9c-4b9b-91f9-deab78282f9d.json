@@ -2,9 +2,10 @@
   "questions": [
     {
       "id": "f8a2e4d1-b6c3-4f9d-9e8a-7c2d5b3f9a0e",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "In a geometric sequence where the first three terms are 16, 8, and 4, determine the smallest value of n for which the sum of the first n terms is greater than 31.",
         "correctAnswer": 6
       },
@@ -22,9 +23,10 @@
     },
     {
       "id": "c7b1d3a2-e5f4-4c8d-8b7a-6d2e5f4c3b1a",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "For a geometric sequence with first three terms 16, 8, and 4, calculate the sum to infinity of this sequence.",
         "correctAnswer": 32
       },

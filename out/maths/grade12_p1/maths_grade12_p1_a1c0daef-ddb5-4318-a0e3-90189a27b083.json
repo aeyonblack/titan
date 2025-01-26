@@ -2,9 +2,10 @@
   "questions": [
     {
       "id": "p9q8r7s6-t5u4-4v3w-2x1y-0z1a2b3c4d5e",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "For what values of k will the equation $$ \\frac{1}{2}x^2-2x+5=k $$ have real and unequal roots?",
         "options": [
           {

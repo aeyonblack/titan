@@ -2,9 +2,10 @@
   "questions": [
     {
       "id": "f8a2e4d1-b6c9-4f3a-9d82-15e7c3a9b456",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "For the function $$ f(x)=\\frac{6}{x+2}-1 $$, what are the equations of the asymptotes?",
         "options": [
           {
@@ -40,9 +41,10 @@
     },
     {
       "id": "c7b3a9e2-d5f8-4b2c-ae15-9f6d4b8c2e31",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "For the function $$ f(x)=\\frac{6}{x+2}-1 $$, calculate the y-intercept.",
         "correctAnswer": 2
       },
@@ -60,9 +62,10 @@
     },
     {
       "id": "e5d1c8f3-a7b6-4e9c-bd93-2f8a5c7d1e42",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "For the function $$ f(x)=\\frac{6}{x+2}-1 $$, calculate the x-intercept.",
         "correctAnswer": 4
       },
@@ -80,9 +83,10 @@
     },
     {
       "id": "b4a9c7e6-f2d5-4a8b-9c31-7d6e5b8a2f14",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "For the function $$ f(x)=\\frac{6}{x+2}-1 $$, determine the equation of the line of symmetry that has a negative gradient. Give your answer in the form y = ...",
         "options": [
           {

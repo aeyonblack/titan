@@ -2,9 +2,10 @@
   "questions": [
     {
       "id": "f8a23d1c-9b45-4e82-a1f2-d8e7c5f9b012",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "Given the quadratic sequence: $$ 1, 7, 15, 25, x, ... $$ What is the value of x?",
         "correctAnswer": 37
       },
@@ -22,9 +23,10 @@
     },
     {
       "id": "a7b12e3f-c890-4d56-b234-567d89e0f123",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "For the quadratic sequence $$ 1, 7, 15, 25, 37, ... $$ What is the expression for the nth term?",
         "options": [
           {
@@ -60,9 +62,10 @@
     },
     {
       "id": "c9d34f5e-ab12-4567-89ef-012345678901",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "For the quadratic sequence where $$ W_n = 2n + 4 $$ represents the first differences, what is the value of the nth term when $$ W_n = 50 $$?",
         "correctAnswer": 595
       },
@@ -80,9 +83,10 @@
     },
     {
       "id": "d2e45f6g-hi78-9012-34jk-lm5678901234",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "In the sequence $$ 0, -\\frac{1}{2}, 0, \\frac{1}{2}, 0, \\frac{3}{2}, 0, \\frac{5}{2}, 0, \\frac{7}{2}, 0, ... $$ What is the 191st term?",
         "correctAnswer": 0
       },
@@ -100,9 +104,10 @@
     },
     {
       "id": "e3f56g7h-i890-1234-5678-901234567890",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "For the sequence $$ 0, -\\frac{1}{2}, 0, \\frac{1}{2}, 0, \\frac{3}{2}, 0, \\frac{5}{2}, 0, \\frac{7}{2}, 0, ... $$ What is the sum of the first 500 terms?",
         "correctAnswer": 31000
       },
@@ -120,9 +125,10 @@
     },
     {
       "id": "f4g56h7i-j890-1234-5678-901234567890",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "For the geometric series $$ 4(\\frac{1-k}{5})+8(\\frac{1-k}{5})^2+16(\\frac{1-k}{5})^3... $$ What are the values of k?",
         "options": [
           {

@@ -2,9 +2,10 @@
   "questions": [
     {
       "id": "f8d2e4a1-b3c9-4f12-9e8d-7c2a34b5d6e8",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Solve for x: $$ 3x^2 + 5x = 7 $$ (correct to TWO decimal places)",
         "options": [
           {
@@ -40,9 +41,10 @@
     },
     {
       "id": "a7c9e5b2-d4f6-4e8a-9b3c-1d2e3f4a5b6c",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Solve for x: $$ 2x^2 = 9x + 5 $$",
         "options": [
           {
@@ -78,9 +80,10 @@
     },
     {
       "id": "b8d4e6c2-f5g7-8h9i-j0k1-l2m3n4o5p6q",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Solve for x: $$ x^2 - 5x > -4 $$",
         "options": [
           {
@@ -116,9 +119,10 @@
     },
     {
       "id": "c9e5f7d3-g6h8-i9j0-k1l2-m3n4o5p6q7r",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Solve for x: $$ x - 3x^{\\frac{1}{2}} = 4 $$",
         "options": [
           {

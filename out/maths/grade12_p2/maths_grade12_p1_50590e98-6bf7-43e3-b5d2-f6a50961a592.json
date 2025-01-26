@@ -3,12 +3,17 @@
   "schemaVersion": 1.0,
   "type": "multi-question",
   "title": "Trigonometry Problems",
+  "metadata": {
+    "grade": "Grade 12",
+    "subject": "Mathematics",
+    "topic": "Trigonometry"
+  },
   "subQuestions": [
     {
       "id": "a1b2c3d4-5e6f-7g8h-9i0j-k1l2m3n4o5p6",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Determine the general solution of: $$ 1+4\\sin^2 x-5\\sin x+\\cos 2x=0 $$",
         "options": [
           {
@@ -35,9 +40,6 @@
         "explanation": "Replace $$ \\cos 2x $$ with $$ 1-2\\sin^2 x $$. Simplify to $$ 2\\sin^2 x-5\\sin x+2=0 $$. Factor to get $$ (2\\sin x-1)(\\sin x-2)=0 $$. Solve: $$ \\sin x=\\frac{1}{2} $$ or $$ \\sin x=2 $$ (no solution). Therefore $$ x = 30° + k\\cdot360° $$ or $$ x = 150° + k\\cdot360°, k \\in Z $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Trigonometry",
         "marks": 7,
         "points": 70
       }
@@ -46,7 +48,7 @@
       "id": "b2c3d4e5-6f7g-8h9i-0j1k-l2m3n4o5p6q7",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Simplify $$ \\frac{\\sin(450°-x)\\tan(x-180°)\\sin 23°\\cos 23°}{\\cos 44°\\sin(-x)} $$",
         "options": [
           {
@@ -73,9 +75,6 @@
         "explanation": "Simplify: $$ \\sin(450°-x) = \\cos x $$, $$ \\tan(x-180°) = \\tan x $$, $$ \\sin(-x) = -\\sin x $$. Note that $$ \\tan x = \\frac{\\sin x}{\\cos x} $$ and $$ \\sin 46° = 2\\sin 23°\\cos 23° $$. After substitution and cancellation, we get $$ -\\frac{1}{2} $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Trigonometry",
         "marks": 6,
         "points": 60
       }

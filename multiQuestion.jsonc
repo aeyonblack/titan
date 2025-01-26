@@ -6,12 +6,16 @@
   "sharedStatement": "string (could also be rich text or LaTeX)",
   "assets": [
     {
-      "id": "asset-id-123",
-      "type": "image | table | video | audio | diagram |",
-      "uri": "https://your-cdn.com/path-to-image.png",
-      "description": "Used for referencing in the statement"
+      "id": "2025_01_22_d51583c07a452780a218g-05",
+      "type": "image",
+      "description": "Image of a diagram"
     }
   ],
+  "metadata": {
+    "grade": "Grade 12",
+    "subject": "Mathematics",
+    "topic": "Analytical Geometry"
+  },
   "subQuestions": [
     // Reuse the single-question schema
     {
@@ -45,9 +49,6 @@
         "explanation": "Take derivative: $$ \\frac{dy}{dx}=3x^2-18x+24=0 $$. Factoring: $$ (x-2)(x-4)=0 $$. Therefore $$ x=2 $$ or $$ x=4 $$. Substitute $$ x=2 $$ into original function to get $$ y=4 $$. Thus point B is $$ (2;4) $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Differential Calculus",
         "marks": 4,
         "points": 40
       }

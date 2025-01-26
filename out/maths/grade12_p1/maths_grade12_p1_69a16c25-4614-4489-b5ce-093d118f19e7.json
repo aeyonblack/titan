@@ -2,9 +2,10 @@
   "questions": [
     {
       "id": "f8d2e5a1-b3c4-4d9a-9f8e-1c2b3d4e5f6a",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Determine $$ f'(x) $$ from first principles if $$ f(x)=-2x^2+6x $$",
         "options": [
           {
@@ -40,9 +41,10 @@
     },
     {
       "id": "a7c1d9e2-b3f4-4c5a-8d6e-9f0b1c2d3e4f",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Find $$ \\frac{dy}{dx} $$ if $$ y=2x^2+\\frac{1}{2}x^4-3 $$",
         "options": [
           {
@@ -78,9 +80,10 @@
     },
     {
       "id": "b8e2f4d1-c5a6-4b7d-9e8f-0a1b2c3d4e5f",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Find $$ f'(x) $$ if $$ f(x)=\\frac{x^3-5x^2+4x}{x-4} $$",
         "options": [
           {
@@ -116,9 +119,10 @@
     },
     {
       "id": "c9f3e5d2-a4b5-4c6d-8e7f-9a0b1c2d3e4f",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "For the curve $$ y=2x^2-3x-5 $$, find the equation of the straight line parallel to the tangent at x=2 that passes through the y-intercept of the curve.",
         "options": [
           {

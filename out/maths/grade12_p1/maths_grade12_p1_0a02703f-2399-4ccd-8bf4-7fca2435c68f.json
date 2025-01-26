@@ -2,9 +2,10 @@
   "questions": [
     {
       "id": "f8d2e4a1-b3c9-4f12-9e8a-7c2b4d5e6f7a",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Determine the points on the curve of $$ y=\\frac{4}{x} $$ where the gradient of the tangent to the curve is -1.",
         "options": [
           {
@@ -40,9 +41,10 @@
     },
     {
       "id": "b2c3d4e5-f6g7-4h8i-9j0k-l1m2n3o4p5q6",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "For the function $$ f(x)=x^3-9x^2+24x-16 $$, calculate the coordinates of point B (local maximum).",
         "options": [
           {
@@ -78,9 +80,10 @@
     },
     {
       "id": "c3d4e5f6-g7h8-4i9j-0k1l-m2n3o4p5q6r7",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "For the function $$ f(x)=x^3-9x^2+24x-16 $$, determine the value of k for which $$ f(x)=k $$ has ONLY negative roots.",
         "correctAnswer": -16
       },
@@ -98,9 +101,10 @@
     },
     {
       "id": "d4e5f6g7-h8i9-4j0k-1l2m-n3o4p5q6r7s8",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "For the function $$ f(x)=x^3-9x^2+24x-16 $$, determine the value of x for which f is concave up.",
         "correctAnswer": 3
       },

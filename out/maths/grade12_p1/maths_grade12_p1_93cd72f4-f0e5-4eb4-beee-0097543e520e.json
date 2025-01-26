@@ -2,9 +2,10 @@
   "questions": [
     {
       "id": "f8a23c1d-9e45-4b12-a8f9-1234567890ab",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Given $$ p(x)=\\log_3 x $$, write down the equation of $$ p^{-1} $$, the inverse of p, in the form $$ y = ... $$",
         "options": [
           {
@@ -40,9 +41,10 @@
     },
     {
       "id": "a7b12c3d-4e56-7f89-0123-456789abcdef",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "Given $$ p(x)=\\log_3 x $$, if $$ p(x) \\leq 2 $$, determine the maximum value of $$ x $$.",
         "correctAnswer": 9
       },
@@ -60,9 +62,10 @@
     },
     {
       "id": "c4d56e7f-8901-2345-6789-abcdef012345",
+      "type": "single-question",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Given that $$ p(x)=\\log_3 x $$ and $$ h(x)=p(-x) $$, what is the x-intercept of $$ h $$?",
         "options": [
           {

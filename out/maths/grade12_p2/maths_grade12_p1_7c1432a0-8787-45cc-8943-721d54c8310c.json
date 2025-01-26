@@ -1,7 +1,7 @@
 {
+  "type": "multi-question",
   "id": "7a8f4500-22a3-0ae3-1847-000000000007",
   "schemaVersion": 1.0,
-  "type": "multi-question",
   "title": "River Bank Trigonometry Problem",
   "sharedStatement": "In the diagram below, C is a point on one side of the Buffalo River and is 3 m above the water. A is a point on the other side of the river directly opposite C on the higher bank. B is a boat on the river. A, B  and  C  are in the same vertical plane. The angle of depression of B from A is $$ 33.7^{\\circ} $$ The angle of depression C from A is $$ 15.60^{\\circ} $$ and  B  from C is $$ 16.7^{\\circ} $$",
   "assets": [
@@ -11,12 +11,17 @@
       "description": "Diagram showing points A, B, C, and D with angles of depression"
     }
   ],
+  "metadata": {
+    "grade": "Grade 12",
+    "subject": "Mathematics",
+    "topic": "Trigonometry"
+  },
   "subQuestions": [
     {
       "id": "7a8f4500-22a3-0ae3-1847-000000000071",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "Calculate the length of BC.",
         "correctAnswer": 10.44
       },
@@ -25,9 +30,6 @@
         "explanation": "In triangle CBE: Using the sine ratio, $$ \\frac{CE}{BC} = \\sin CBE $$ where CE = 3m. Therefore: $$ BC = \\frac{CE}{\\sin 16.7^{\\circ}} = \\frac{3}{\\sin 16.7^{\\circ}} = 10.44 $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Trigonometry",
         "marks": 3,
         "points": 30
       }
@@ -36,7 +38,7 @@
       "id": "7a8f4500-22a3-0ae3-1847-000000000072",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "Calculate the length of AB.",
         "correctAnswer": 17.96
       },
@@ -45,9 +47,6 @@
         "explanation": "In triangle ABC, using the sine rule: $$ \\frac{AB}{\\sin C} = \\frac{BC}{\\sin A} $$ Therefore: $$ AB = \\frac{BC \\cdot \\sin C}{\\sin A} = \\frac{10.44 \\cdot \\sin 32.3^{\\circ}}{\\sin 18.1^{\\circ}} = 17.96 $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Trigonometry",
         "marks": 3,
         "points": 30
       }
@@ -56,7 +55,7 @@
       "id": "7a8f4500-22a3-0ae3-1847-000000000073",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "Calculate the length of AD.",
         "correctAnswer": 10
       },
@@ -65,9 +64,6 @@
         "explanation": "Using the sine ratio: $$ \\frac{AD}{AB} = \\sin CBD $$ Therefore: $$ AD = AB \\cdot \\sin CBD = 17.96 \\cdot \\sin 33.7^{\\circ} = 9.96 \\approx 10 $$ meters"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Trigonometry",
         "marks": 3,
         "points": 30
       }

@@ -11,12 +11,17 @@
       "description": "Circle geometry diagram showing points P, T, R, S, and O"
     }
   ],
+  "metadata": {
+    "grade": "Grade 12",
+    "subject": "Mathematics",
+    "topic": "Euclidean Geometry and Measurement"
+  },
   "subQuestions": [
     {
       "id": "a1b2c3d4-e5f6-4g7h-8i9j-k0l1m2n3o4p5",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Express $$ \\hat{O}_{1} $$ in terms of x.",
         "options": [
           {
@@ -43,9 +48,6 @@
         "explanation": "Since OS = OT (radii), $$ \\hat{T}_{2} = x $$. In triangle OST, sum of angles = 180°, therefore $$ \\hat{O}_{1} = 180° - 2x $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Euclidean Geometry and Measurement",
         "marks": 2,
         "points": 20
       }
@@ -54,7 +56,7 @@
       "id": "b2c3d4e5-f6g7-5h6i-9j0k-l1m2n3o4p5q6",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Express $$ \\hat{P} $$ in terms of x.",
         "options": [
           {
@@ -81,9 +83,6 @@
         "explanation": "Angle at centre = 2 × angle at circumference, therefore $$ \\hat{P} = \\frac{\\hat{O}_{1}}{2} = \\frac{180° - 2x}{2} = 90° - x $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Euclidean Geometry and Measurement",
         "marks": 2,
         "points": 20
       }
@@ -92,7 +91,7 @@
       "id": "c3d4e5f6-g7h8-6i7j-0k1l-m2n3o4p5q6r7",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "multiple-choice",
+        "format": "multiple-choice",
         "question": "Express $$ \\hat{R} $$ in terms of x.",
         "options": [
           {
@@ -119,9 +118,6 @@
         "explanation": "Since SOTR is a parallelogram, opposite angles are equal. Therefore $$ \\hat{O}_{1} = \\hat{R} = 180° - 2x $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Euclidean Geometry and Measurement",
         "marks": 2,
         "points": 20
       }
@@ -130,7 +126,7 @@
       "id": "d4e5f6g7-h8i9-7j8k-1l2m-n3o4p5q6r7s8",
       "schemaVersion": 1.0,
       "questionData": {
-        "type": "numeric",
+        "format": "numeric",
         "question": "Calculate the value of x if SOTR is a parallelogram.",
         "correctAnswer": 30
       },
@@ -139,9 +135,6 @@
         "explanation": "In a parallelogram, opposite angles are equal. Therefore $$ 180° - 2x = 90° + x $$. Solving: $$ 3x = 90° $$, thus $$ x = 30° $$"
       },
       "metadata": {
-        "grade": "Grade 12",
-        "subject": "Mathematics",
-        "topic": "Euclidean Geometry and Measurement",
         "marks": 3,
         "points": 30
       }
