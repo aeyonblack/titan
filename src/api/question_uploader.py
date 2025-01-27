@@ -93,17 +93,7 @@ class QuestionAPIClient:
 
     def bulk_upload_single_questions(self, questions: List[Dict]) -> Optional[Dict]:
         """Bulk upload questions with chunking for large datasets."""
-        CHUNK_SIZE = 50  # Adjust based on API limits
-        results = []
-        
-        for i in range(0, len(questions), CHUNK_SIZE):
-            chunk = questions[i:i + CHUNK_SIZE]
-            result = self._send_request("/api/quiz/bulk", {"questions": chunk})
-            if result:
-                results.append(result)
-            logger.info(f"Processed chunk {i//CHUNK_SIZE + 1} of {(len(questions)-1)//CHUNK_SIZE + 1}")
-            
-        return results
+        return self._send_request("/api/quiz/bulk_questions", {"questions": questions})
 
 class QuestionUploader:
     """Handles processing of question files/folders with parallel processing."""
@@ -138,7 +128,11 @@ class QuestionUploader:
         failed = 0
 
         with ThreadPoolExecutor(max_workers=self.max_workers) as executor:
-            future_to_file = {executor.submit(self._process_file, f): f for f in files}
+            if is_bulk:
+                future_to_file = {executor.submit(self.process_bulk_file, f): f for f in files}
+            else:
+                future_to_file = {executor.submit(self._process_file, f): f for f in files}
+
             for future in as_completed(future_to_file):
                 file = future_to_file[future]
                 try:
@@ -152,7 +146,7 @@ class QuestionUploader:
 
         logger.info(f"Processing complete. Successful: {successful}, Failed: {failed}")
 
-    def process_bulk_file(self, file_path: str):
+    def process_bulk_file(self, file_path: str) -> bool:
         """Process bulk file with improved error handling."""
         try:
             with open(file_path, 'r', encoding='utf-8') as f:
@@ -162,12 +156,16 @@ class QuestionUploader:
                     return
                     
                 results = self.client.bulk_upload_single_questions(data["questions"])
-                logger.info(f"Bulk upload completed. Results: {len(results) if results else 0} chunks processed")
-                
+                if results:
+                    logger.info(f"Bulk upload completed. Results: {len(results) if results else 0} questions processed")
+                    return True
+                return False      
         except json.JSONDecodeError:
             logger.error(f"Invalid JSON in file: {file_path}")
+            return False
         except Exception as e:
             logger.error(f"Error processing bulk file: {str(e)}")
+            return False
 
 def main():
     parser = ArgumentParser(description="Upload questions to eLearning API")
@@ -203,8 +201,10 @@ def main():
     uploader = QuestionUploader(client, max_workers=args.workers)
 
     try:
-        if args.command in ["multi", "single"]:
-            uploader.process_folder(args.folder, is_bulk=args.command == "bulk")
+        if args.command == "multi":
+            uploader.process_folder(args.folder)
+        elif args.command == "single":
+            uploader.process_folder(args.folder, is_bulk=True)
         elif args.command == "bulk":
             uploader.process_bulk_file(args.file)
     except KeyboardInterrupt:
